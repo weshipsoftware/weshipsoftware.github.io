@@ -1,29 +1,24 @@
-::selection {
-  background-color: aqua;
-  color: light-dark(black, #0F172A);
-}
+* {line-height: calc(1em + 0.4rem)}
 
-* {line-height: calc(1em + .5rem)}
+::selection {background: cyan}
 
 :root {
-  background-color: light-dark(white, #121212);
-  color: light-dark(black, #BCBCBC);
-  color-scheme: light dark;
-  font-family: var(--text);
+  font-family: text, sans-serif;
   font-size: 16px;
-  font-size: clamp(1rem, 2vw, 1.5rem);
+  font-size: clamp(1rem, 2vw, 3rem);
 }
 
 a {
-  color: light-dark(black, #E5E5E5);
+  color: inherit;
   font-weight: 500;
-  margin: 0 -.125rem;
-  padding: 0 .125rem;
+  margin: 0 -0.125rem;
+  padding: 0 0.125rem;
+  text-decoration-color: mediumblue;
 
   &:hover {
-    background-color: light-dark(black, #E5E5E5);
-    color: light-dark(white, #121212);
-    text-decoration: none;;
+    background: mediumblue;
+    color: white !important;
+    text-decoration: none;
   }
 }
 
@@ -32,28 +27,30 @@ article {
   max-width: 32rem;
   padding: 0 1.5rem 7rem 1.5rem;
   position: relative;
+
   @media (max-width: 45rem) {padding-bottom: 3rem}
+
   *:first-child {margin-top: 0}
 }
 
 aside {
-  color: light-dark(teal, #49DE80);
-  font-family: var(--note);
-  font-size: .875rem;
+  color: mediumblue;
+  font-family: note, text, sans-serif;
+  font-size: 0.875rem;
   line-height: 1.25rem;
   position: absolute;
   width: 6rem;
 
-  @media (max-width: 47rem) {display: none}
+  @media (max-width: 48rem) {display: none}
 
   &.left {
-    margin-left: -7.5rem;
+    margin-left: -8rem;
     text-align: right;
     transform: rotate(-1deg);
   }
 
   &.right {
-    margin-right: -6rem;
+    margin-right: -6.5rem;
     right: 0;
     transform: rotate(1deg);
   }
@@ -67,28 +64,36 @@ blockquote {
 
 body {margin: 0}
 
+/* button --> orangered */
+
 h1 {
-  color: light-dark(black, #EEEEEE);
-  font-family: var(--heading);
+  background: black;
+  color: white;
+  display: inline-block;
   font-size: 2rem;
   font-weight: 900;
-  margin: 2rem 0 1rem 0;
+  /* margin: 2rem 0 1rem 0; */
+  margin: 2rem -0.25rem 1rem -0.25rem;
+  padding: 0 0.25rem;
   text-transform: uppercase;
+  transform: rotate(-1deg);
+
+  small {font-variant: all-small-caps}
 }
 
 h2 {
-  color: light-dark(firebrick, #A68BFA);
-  font-size: 1.5rem;
+  color: crimson;
+  font-size: 1.25rem;
   font-weight: 900;
-  margin: 3rem 0 .5rem 0;
+  margin: 3rem 0 0.4rem 0;
+  letter-spacing: -0.01em;
 }
 
 h3 {
-  color: light-dark(black, #EEEEEE);
   font-size: 1.25rem;
   font-weight: 700;
   font-variant: all-small-caps;
-  margin: 1.5rem 0 .5rem 0;
+  margin: 1.5rem 0 0.4rem 0;
 }
 
 header {
@@ -98,52 +103,52 @@ header {
   text-transform: lowercase;
 
   a {
-    color: light-dark(silver, #404040);
+    color: silver;
     margin-right: 1.5rem;
     text-decoration: none;
-  }
 
-  a:first-child {
-    color: light-dark(blue, #A68BFA);
+    &:first-child {
+      color: mediumblue;
 
-    &:hover {color: light-dark(white, #121212)}
+      &:before {
+        content: "🚀";
+        display: inline-block;
+        margin: auto 0.5rem auto -2rem;
+        text-align: right;
+        width: 1.5rem;
 
-    &:before {
-      content: "🚀";
-      display: inline-block;
-      margin: auto .5rem auto -2rem;
-      text-align: right;
-      width: 1.5rem;
-      @media (max-width: 37rem) {display: none}
+        @media (max-width: 37rem) {display: none}
+      }
     }
   }
 }
 
 hr {
-  background-color: light-dark(whitesmoke, #262626);
+  background: whitesmoke;
   border: none;
-  height: .25rem;
+  height: 0.25rem;
   margin: 3rem 0;
 }
 
 hr + h1, hr + h2, hr + h3 {margin-top: 0}
 
 mark, strong em {
-  background-color: light-dark(yellow, #14532D);
+  background: yellow;
   font-style: normal;
   font-weight: 700;
-  margin: 0 -.125rem;
-  padding: 0 .125rem;
+  margin: 0 -0.125rem;
+  padding: 0 0.125rem;
+
   a {font-weight: 700}
 }
 
 ol, ul {
-  margin: 0 0 .5rem 0;
+  margin: 0 0 0.4rem 0;
   padding: 0;
+
   @media (max-width: 37rem) {padding: 0 0 0 1.5rem}
-  li {margin-bottom: .5rem}
+
+  li {margin-bottom: 0.4rem}
 }
 
-p {margin: 0 0 .5rem 0}
-
-strong {color: light-dark(black, #E5E5E5)}
+p {margin: 0 0 0.4rem 0}

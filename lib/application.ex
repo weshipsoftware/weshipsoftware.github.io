@@ -1,12 +1,15 @@
 defmodule WSS do
-	use Application
+  use Application
 
-	def start(_type, _args) do
-	  children = [
-			{Bandit, plug: Server},
-      {Watcher, ["docs", "priv/live"]}
-		]
+  @src Application.compile_env!(:wss, :src)
+  @tgt Application.compile_env!(:wss, :tgt)
 
-		Supervisor.start_link(children, strategy: :one_for_one, name: Supervisor)
-	end
+  def start(_type, _args) do
+    children = [
+      {Bandit, plug: Server},
+      {Watcher, [@src, @tgt]}
+    ]
+
+    Supervisor.start_link(children, strategy: :one_for_one, name: Supervisor)
+  end
 end

@@ -1,5 +1,6 @@
 ---
 layout: _layout.md
+pageTitle: "We Ship Software: Release Notes"
 pageClass: release-note
 pageId: index
 ---
@@ -35,6 +36,8 @@ _predictable timeline_ for a _reasonable rate_.
   R&D/mobile ad prototypes to pay for free hotspot wifi.
 - [IDEXX Labs](#idexx)
   Veterinarian diagnostic testing and training, now in AU.
+- [InCharge Energy](/release-notes/incharge-energy)
+  Millions of daily messages processed in realtime.
 - [Localytics](#localytics)
   Use Twitter data to make smarter marketing decisions.
 - [Mirion](#mirion)

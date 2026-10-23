@@ -1,95 +1,75 @@
 defmodule Markdown do
-	require Logger
+  require Logger
 
-	defstruct [:source, :target, :html, :changed?]
+  @src Application.compile_env!(:wss, :src)
+  @tgt Application.compile_env!(:wss, :tgt)
 
-	def build(paths) do
+  def build(paths) do
     paths
     |> Enum.filter(&valid?/1)
-    |> Enum.each(fn path ->
-      path
-      |> cast()
-      |> then(& if &1.changed?, do: save(&1))
-    end)
-	end
+    |> Enum.map(&target/1)
+    |> Enum.map(&html/1)
+    |> Enum.filter(&changed?/1)
+    |> Enum.each(&save/1)
+  end
 
-	def include(source, context \\ []), do: render("priv/live/#{source}", context)
+  defp valid?(path) do
+    Path.extname(path) == ".md" &&
+      !(Path.basename(path) |> String.starts_with?("_"))
+  end
 
-	defp valid?(path) do
-	  Path.extname(path) == ".md"
-		&& !(Path.basename(path) |> String.starts_with?("_"))
-	end
+  defp target(src) do
+    tgt =
+      src
+      |> String.replace_prefix(@src, @tgt)
+      |> String.replace_suffix(".md", ".html")
 
-	defp cast(path) when is_binary(path), do: cast(%__MODULE__{source: path})
+    {src, tgt}
+  end
 
-	defp cast(%__MODULE__{target: target} = file) when is_nil(target) do
-	  target = file.source
-		|> String.replace_prefix("priv/live", "docs")
-		|> String.replace_suffix(".md", ".html")
-		cast(%__MODULE__{file | target: target})
-	end
+  defp html({src, tgt}), do: {src, tgt, render(src)}
 
-	defp cast(%__MODULE__{html: html} = file) when is_nil(html) do
-	  html = render(file.source)
-		cast(%__MODULE__{file | html: html})
-	end
+  defp render(src, cxt \\ []) do
+    data = File.read!(src)
 
-	defp cast(%__MODULE__{changed?: changed?} = file) when is_nil(changed?) do
-	  changed? = !File.exists?(file.target)
-		|| File.read!(file.target) != file.html
-	  %__MODULE__{file | changed?: changed?}
-	end
+    {yaml, md} =
+      if String.starts_with?(data, "---") do
+        [_, yaml, md] = String.split(data, "---", parts: 3)
+        {yaml, md}
+      else
+        {[], data}
+      end
 
-	defp render(source, context \\ []) do
-	  source
-		|> File.read!()
-		|> parse(:markdown)
-		|> parse(:yaml)
-		|> merge(context)
-		|> eval()
-		|> layout()
-	end
+    {template, cxt} =
+      yaml
+      |> YamlElixir.read_from_string!()
+      |> Map.new(fn {k, v} -> {String.to_atom(k), v} end)
+      |> Map.to_list()
+      |> Keyword.merge(cxt)
+      |> Keyword.put(:include, &render("#{@src}/#{&1}", &2))
+      |> Keyword.pop_lazy(:layout, fn -> false end)
 
-	defp parse(data, :markdown) do
-	  if !String.starts_with?(data, "---"),
-			do: {[], data},
-		else: data
-      |> String.split("---", parts: 3)
-      |> then(fn [_, yaml, md] -> {yaml, md} end)
-	end
+    html =
+      md
+      |> EEx.eval_string(assigns: cxt)
+      |> MDEx.to_html!(render: [unsafe: true])
 
-	defp parse({yaml, markdown}, :yaml) do
-    yaml
-    |> YamlElixir.read_from_string!()
-    |> Enum.map(fn({k, v}) -> {String.to_atom(k), v} end)
-    |> then(fn yaml -> {yaml, markdown} end)
-	end
+    if template do
+      cxt = Keyword.put(cxt, :inner_content, html)
+      render("#{@src}/#{template}", cxt)
+    else
+      html
+    end
+  end
 
-	defp merge({assigns, content}, context) do
-		assigns
-		|> Keyword.merge(context)
-		|> Keyword.pop_lazy(:layout, fn -> nil end)
-		|> then(fn {layout, assigns} -> {assigns, content, layout} end)
-	end
+  defp changed?({_, tgt, html}) do
+    !File.exists?(tgt) ||
+      File.read!(tgt) != html
+  end
 
-	defp eval({assigns, content, layout}) do
-    content
-    |> EEx.eval_string(assigns: assigns)
-    |> MDEx.to_html!(render: [unsafe: true])
-    |> then(fn content -> {assigns, content, layout} end)
-	end
-
-	defp layout({_, content, nil}), do: content
-	defp layout({assigns, content, template}) do
-	  render("priv/live/#{template}",
-			Keyword.put(assigns, :inner_content, content))
-	end
-
-	defp save(%__MODULE__{} = file) do
-    Logger.info("Building #{file.source} -> #{file.target}")
-    file.target
-    |> Path.dirname()
-    |> File.mkdir_p!()
-    File.write!(file.target, file.html)
-	end
+  defp save({src, tgt, html}) do
+    Logger.info("Building #{src} -> #{tgt}")
+    File.mkdir_p!(Path.dirname(tgt))
+    File.write!(tgt, html)
+  end
 end

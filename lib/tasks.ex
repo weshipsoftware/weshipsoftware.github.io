@@ -1,26 +1,38 @@
 defmodule Mix.Tasks.Build do
   require Logger
-	use Mix.Task
+  use Mix.Task
 
-	def run(["assets"]) do
-	  Logger.info("Building assets")
-    Mix.Task.run("esbuild", ["default", "--minify"])
-	end
+  @src Application.compile_env!(:wss, :src)
+  @tgt Application.compile_env!(:wss, :tgt)
 
-	def run(["markdown"]), do: tree("priv/live") |> Markdown.build()
-	def run(["sitemap"]),  do: tree("docs")      |> Sitemap.build()
+  def run(["assets"]) do
+    Logger.info("Building assets")
+    Mix.Task.run("esbuild", ["default"])
+  end
 
-	def run(_) do
+  def run(["markdown"]) do
+    @src
+    |> tree()
+    |> Markdown.build()
+  end
+
+  def run(["sitemap"]) do
+    @tgt
+    |> tree()
+    |> Sitemap.build()
+  end
+
+  def run(_) do
     run(["assets"])
     run(["markdown"])
     run(["sitemap"])
-	end
+  end
 
-	defp tree(directory) do
-    directory
+  defp tree(dir) do
+    dir
     |> File.ls!()
-    |> Enum.map(& "#{directory}/#{&1}")
-    |> Enum.map(& if File.dir?(&1), do: tree(&1), else: &1)
+    |> Enum.map(&"#{dir}/#{&1}")
+    |> Enum.map(&if File.dir?(&1), do: tree(&1), else: &1)
     |> List.flatten()
-	end
+  end
 end
