@@ -1,4 +1,4 @@
-/* css/fonts.css */
+/* css/design.css */
 @font-face {
   font-family: text;
   font-style: normal;
@@ -75,8 +75,6 @@
   font-family: note;
   src: url(/@/fonts/note.woff2);
 }
-
-/* css/design.css */
 * {
   line-height: calc(1em + 0.4rem);
 }
@@ -85,7 +83,8 @@
 }
 :root {
   font-family: text, sans-serif;
-  font-size: 17px;
+  font-size: 16px;
+  font-size: clamp(1rem, 2vw, 1.5rem);
 }
 a {
   color: inherit;
@@ -102,7 +101,7 @@ a {
 }
 article {
   margin: auto;
-  max-width: 39.5rem;
+  max-width: 32rem;
   padding: 0 1.5rem 7rem 1.5rem;
   position: relative;
   @media (max-width: 45rem) {
@@ -110,25 +109,6 @@ article {
   }
   *:first-child {
     margin-top: 0;
-  }
-}
-div {
-  &.center {
-    text-align: center;
-    a {
-      background-color: green !important;
-      border: 1px solid black;
-      border-radius: 5px 5px 5px;
-      color: white !important;
-      padding: 5px;
-      text-decoration: none;
-      &:hover {
-        text-decoration: underline;
-      }
-    }
-    p {
-      line-height: unset;
-    }
   }
 }
 aside {
@@ -141,7 +121,7 @@ aside {
   line-height: 1.25rem;
   position: absolute;
   width: 6rem;
-  @media (max-width: 62rem) {
+  @media (max-width: 48rem) {
     display: none;
   }
   &.left {
@@ -155,11 +135,6 @@ aside {
     transform: rotate(1deg);
   }
 }
-blockquote {
-  font-size: 1.25rem;
-  margin: 1rem 0;
-  padding: 0;
-}
 body {
   margin: 0;
 }
@@ -171,12 +146,26 @@ h1 {
   font-size: 2rem;
   font-weight: 900;
   margin: 2rem -0.25rem 1rem -0.25rem;
-  padding: 0 0.25rem;
+  padding: 0 .25rem;
   text-transform: uppercase;
   transform: rotate(-1deg);
-  small {
+  &:before {
+    background: white;
+    color: black;
+    display: block;
+    font-size: 1rem;
     font-variant: all-small-caps;
+    line-height: 1em;
+    margin: -1px 0 0 calc(-.25rem - 1px);
+    padding: 0 .25rem;
+    width: calc(100% + .5rem);
   }
+}
+h1 + p,
+article > p:first-of-type {
+  font-size: 1.25rem;
+  margin: 1rem 0;
+  padding: 0;
 }
 h2 {
   color: crimson;
@@ -193,7 +182,7 @@ h3 {
 }
 header {
   margin: auto;
-  max-width: 39.5rem;
+  max-width: 32rem;
   padding: 2.33rem 1.5rem 3rem 1.5rem;
   text-transform: lowercase;
   a {
@@ -206,7 +195,6 @@ header {
         background-image: url(/@/images/rocket.jpg);
         background-size: cover;
         content: "";
-        height: 1rem;
         display: inline-block;
         height: 2rem;
         margin: auto 0.5rem -.25rem -2.5rem;
@@ -253,9 +241,46 @@ ul {
   li {
     margin-bottom: 0.4rem;
   }
+  li > a,
+  li > strong {
+    display: inline;
+    &:after {
+      content: " \a";
+      white-space: pre;
+    }
+  }
 }
 p {
   margin: 0 0 0.4rem 0;
+}
+section.cta {
+  background: mintcream;
+  border: 3px solid green;
+  border-width: .25rem 0;
+  border-radius: .25rem;
+  box-shadow: 0 0 3px green;
+  margin: 3rem 0;
+  padding: 1.5rem;
+  text-align: center;
+  &:last-child {
+    margin-bottom: 0;
+  }
+  a {
+    background: green;
+    border-radius: .25rem;
+    box-shadow: 0 0 3px slateblue;
+    color: white;
+    display: inline-block;
+    font-weight: 700;
+    margin: .5rem 0;
+    padding: .5rem 1rem;
+    text-decoration: none;
+    transition: all 0.1s ease-in-out;
+    &:hover {
+      rotate: -0.05deg;
+      scale: 1.05;
+    }
+  }
 }
 
 /* css/readme.css */
@@ -263,17 +288,11 @@ body#readme {
   header a:last-child {
     display: none;
   }
-  ul:nth-of-type(1) {
-    margin-bottom: 1rem;
-    @media (max-width: 37rem) {
-      li a {
-        display: inline;
-      }
-      li a:after {
-        content: "\a";
-        white-space: pre;
-      }
-    }
+  h1 {
+    background: transparent;
+    color: black;
+    font-size: 1.875rem;
+    transform: rotate(0deg);
   }
   article > p:last-child {
     color: navy;
@@ -285,16 +304,10 @@ body#readme {
   }
 }
 
-/* css/release-notes.css */
-body.release-note#index {
-  @media (max-width: 37rem) {
-    li a {
-      display: inline;
-    }
-    li a:after {
-      content: "\a";
-      white-space: pre;
-    }
+/* css/previous-gigs.css */
+body.previous-gig:not(#index) {
+  h1:before {
+    content: "Previous Gig";
   }
 }
 
