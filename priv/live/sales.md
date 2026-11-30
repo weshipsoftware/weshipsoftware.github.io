@@ -53,23 +53,25 @@ a full team or handing the work to strangers**.
 
 <aside class="left">Have a unique workflow?</aside>
 
-We design and develop around your business and your workflows, not an off-the-shelf,
-one-size-fits-all template. AI-accelerated where it helps, careful engineering where it matters.
-
+**AI-accelerated** where it helps with **careful engineering** where it matters.
+We’ll design and develop around your business and your workflows, not an
+off-the-shelf, one-size-fits-all template.
 
 ### Project Recovery & Stabilization
 
 <aside class="left">Is your project at risk?</aside>
 
-We’ll assess what’s there, stabilize the risky parts, make a practical plan to
-get back on track, and help get it shipping again.
+Stop spinning, get **unstuck as soon as possible**. We’ll assess what’s there,
+stabilize the risky parts, make a practical plan to get back on track, and help
+get it shipping again.
 
 ### Software Architecture & Blueprinting
 
 <aside class="left">Unsure where<br/>to go next?</aside>
 
-Make your next technical decisions with confidence. We’ll create a clear roadmap
-and a sound architecture designed to grow with your business.
+Make your next technical decisions **with confidence**. We’ll work with you to
+create a clear roadmap with a sound architecture and an actionable plan designed
+to grow with your business.
 
 ---
 

@@ -16,9 +16,9 @@ headquarters as the **sole mobile developer**.
 
 The Challenge
 -------------
-1. Give retailers a way to **integrate PayPal’s services into their own apps**.
-2. Connect those apps to cash registers to handle **digital in-store payments**.
-3. Make the process **seamless for shoppers**.
+1. Give retailers a way to integrate PayPal’s services into their own apps.
+2. Connect those apps to cash registers to handle digital in-store payments.
+3. Make the process seamless for shoppers.
 
 The Solution
 ------------
