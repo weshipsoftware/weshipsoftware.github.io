@@ -1,4 +1,4 @@
-[Book a FREE 30 minute consultation!](https://calendly.com/email-weshipsoftware/30min)
+[Book a project-fit call!](https://calendly.com/email-weshipsoftware/30min)
 
 _No pitch deck, no salesperson, no commitment._
 

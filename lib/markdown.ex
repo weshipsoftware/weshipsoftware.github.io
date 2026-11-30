@@ -14,8 +14,10 @@ defmodule Markdown do
     |> Stream.run()
   end
 
-  defp valid?(path),
-    do: Path.extname(path) == ".md" && !(Path.basename(path) |> String.starts_with?("_"))
+  defp valid?(path) do
+    Path.extname(path) == ".md" &&
+      !(Path.basename(path) |> String.starts_with?("_"))
+  end
 
   defp target(source) do
     target =
@@ -53,16 +55,14 @@ defmodule Markdown do
       |> EEx.eval_string(assigns: context)
       |> MDEx.to_html!(render: [unsafe: true])
 
-    if template do
-      context = Keyword.put(context, :inner_content, html)
-      render("#{@source}/#{template}", context)
-    else
-      html
-    end
+    if template,
+      do: render("#{@source}/#{template}", Keyword.put(context, :inner_content, html)),
+      else: html
   end
 
-  defp changed?({_, target, html}),
-    do: !File.exists?(target) || File.read!(target) != html
+  defp changed?({_, target, html}) do
+    !File.exists?(target) || File.read!(target) != html
+  end
 
   defp save({source, target, html}) do
     Logger.info("Building #{source} -> #{target}")

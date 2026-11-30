@@ -73,15 +73,7 @@ aside {
   }
 }
 
-blockquote {
-  font-size: 1.25rem;
-  margin: 1rem 0;
-  padding: 0;
-}
-
 body {margin: 0}
-
-/* button --> orangered */
 
 h1 {
   background: black;
@@ -91,11 +83,27 @@ h1 {
   font-size: 2rem;
   font-weight: 900;
   margin: 2rem -0.25rem 1rem -0.25rem;
-  padding: 0 0.25rem;
+  padding: 0 .25rem;
   text-transform: uppercase;
   transform: rotate(-1deg);
 
-  small {font-variant: all-small-caps}
+  &:before {
+    background: white;
+    color: black;
+    display: block;
+    font-size: 1rem;
+    font-variant: all-small-caps;
+    line-height: 1em;
+    margin: -1px 0 0 calc(-.25rem - 1px);
+    padding: 0 .25rem;
+    width: calc(100% + .5rem);
+  }
+}
+
+h1 + p, article > p:first-of-type {
+  font-size: 1.25rem;
+  margin: 1rem 0;
+  padding: 0;
 }
 
 h2 {
@@ -131,7 +139,6 @@ header {
         background-image: url('/@/images/rocket.jpg');
         background-size: cover;
         content: "";
-        height: 1rem;
         display: inline-block;
         height: 2rem;
         margin: auto 0.5rem -.25rem -2.5rem;
@@ -172,6 +179,15 @@ ol, ul {
   @media (max-width: 37rem) {padding: 0 0 0 1.5rem}
 
   li {margin-bottom: 0.4rem}
+
+  li > a, li > strong {
+    display: inline;
+
+    &:after {
+      content: " \a";
+      white-space: pre;
+    }
+  }
 }
 
 p {margin: 0 0 0.4rem 0}
