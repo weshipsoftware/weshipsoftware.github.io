@@ -5,14 +5,9 @@ pageId: readme
 ---
 
 **_We Ship Software_** is a small-batch internet studio run by
-[Jarrod Taylor][jt] & [Richard Rissanen][rr] focused on one thing:
-**shipping software**.
-
-
-
-
-
-<!-- Problem -->
+[Jarrod Taylor](https://jarrodtaylor.me) &
+[Richard Rissanen](https://richard.is)
+focused on one thing: **shipping software**.
 
 <aside class="right">
   <p>Hiring sites<br/>are broken.</p>
@@ -23,29 +18,11 @@ Hiring means sifting through a flood of applicants followed by weeks of
 interviewing to _maybe_ find the right fit. A string of freelancers leads to
 inconsistent work and _more time managing_ than making progress.
 
-
-
-
-
-<!-- Solution -->
-
-You need capable people who **understand the problem** and **own the work**.
-
-
-
-
-
-<!-- Target Audience -->
+You need capable pros who **understand the problem** and **own the effort**.
 
 We help **independent, product-led businesses** build the right thing, recover
 work that’s gone off track, and make sound technical decisions **without hiring
 a full team or handing the work to strangers**.
-
-
-
-
-
-<!-- Explanation -->
 
 ---
 
@@ -75,59 +52,35 @@ to grow with your business.
 
 ---
 
-
-
-
-
-<!-- Biggest objection -->
-
 ## A small studio, by design
 
-Jarrod and Richard bring decades of experience across project management,
-solutions architecture, and hands-on engineering. We’ve shipped software used
-daily by thousands of companies and millions of customers.
+<aside class="right">Lower overhead, higher impact.</aside>
 
-We keep our client roster limited so we can focus on the work. No outsourcing.
-No layers between you and the people doing it.
+**We keep our client roster small** so we can manage, architect, and build
+your project ourselves, **_hands-on from start to finish_**. Our **focused,
+direct collaboration** means fewer handoffs, less coordination, less context
+loss, and faster decisions.
 
+## Proven experience, real-world impact
 
+We’ve each dedicated over two decades to shipping software used daily by
+**thousands of companies** and **millions of customers**.
 
-
-
-<!-- Case studies -->
-
-## Decades of experience
-
-We have decades of experience shipping software used daily by **thousands of
-companies and millions of customers**.
+<aside class="right">Check back soon for more.</aside>
 
 - [InCharge Energy](/previous-gigs/incharge-energy)
   Millions of daily messages processed in real time.
 - [PayPal](/previous-gigs/paypal)
-  Mobile Retailer SDK for contactless in–store purchases.
+  Connected retail apps with point-of-sale to handle in-store purchases.
 
-[...and there are many more.](/previous-gigs)
+## Straightforward, weekly pricing
 
+<aside class="right">Pause or stop anytime.</aside>
 
-
-
-
-<!-- Risk reversal -->
-
-## Straightforward weekly pricing
-
-Work is offered as a weekly subscription, priced at **_$5,000–$15,000 per week_**,
-depending on the pace and level of involvement you need. Payment is due upfront
-each Monday.
-
-Before work begins, we map the project and agree on sustainable milestones. If
-priorities change, we can adjust the scope together.
-
-
-
-
-
-<!-- Call to action -->
+We bill on a **weekly subscription** ranging from **_$5,000 to $15,000_**,
+depending on pace and involvement. Week-to-week means **no long term
+commitments** and **no vendor lock-ins**. And by paying upfront for that week’s
+deliverables, **you retain ownership of the work we create for you**.
 
 <section class="cta">
 
@@ -140,6 +93,3 @@ priorities change, we can adjust the scope together.
 </section>
 
 — Jarrod & Richard
-
-[jt]: https://jarrodtaylor.me
-[rr]: https://richard.is
