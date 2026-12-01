@@ -15,8 +15,7 @@ defmodule Markdown do
   end
 
   defp valid?(path) do
-    Path.extname(path) == ".md" &&
-      !(Path.basename(path) |> String.starts_with?("_"))
+    Path.extname(path) == ".md" and not String.starts_with?(Path.basename(path), "_")
   end
 
   defp target(source) do
@@ -61,7 +60,7 @@ defmodule Markdown do
   end
 
   defp changed?({_, target, html}) do
-    !File.exists?(target) || File.read!(target) != html
+    File.read(target) != {:ok, html}
   end
 
   defp save({source, target, html}) do

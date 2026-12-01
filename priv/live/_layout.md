@@ -1,3 +1,7 @@
+<%
+  build_ts = round(System.os_time(:second) / 60)
+%>
+
 <!DOCTYPE html>
 <html lang="en">
   <head>
@@ -15,13 +19,17 @@
     <link rel="preload" as="font" type="font/woff2" href="/@/fonts/700i.woff2">
     <link rel="preload" as="font" type="font/woff2" href="/@/fonts/900.woff2">
     <link rel="preload" as="font" type="font/woff2" href="/@/fonts/note.woff2">
-    <link rel="stylesheet" href="/@/styles.css">
-    <script src="/@/async.js" async></script>
-    <script src="/@/defer.js" defer></script>
+    <link rel="stylesheet" href="/@/styles.css?<%= build_ts %>">
+    <script src="/@/async.js?<%= build_ts %>" async></script>
+    <script src="/@/defer.js?<%= build_ts %>" defer></script>
     <title><%= assigns[:pageTitle] || "We Ship Software" %></title>
   </head>
   <body class="<%= assigns[:pageClass] %>" id="<%= assigns[:pageId] %>">
     <main>
+      <div id="banner">
+        We have <strong>1 opening</strong> remaining for Q1 2027.
+        <a href="mailto:email@weshipsoftware.com">Email</a> about booking.
+      </div>
       <header>
         <a href="mailto:email@weshipsoftware.com">email@weshipsoftware.com</a>
         <a href="/">ReadMe</a>

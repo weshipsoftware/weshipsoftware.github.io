@@ -192,15 +192,16 @@ header {
     &:first-child {
       color: mediumblue;
       &:before {
-        background-image: url(/@/images/rocket.jpg);
-        background-size: cover;
+        background-image: url(/@/images/logo.svg);
+        background-size: contain;
+        background-position: center center;
+        background-repeat: no-repeat;
         content: "";
         display: inline-block;
-        height: 2rem;
-        margin: auto 0.5rem -.25rem -2.5rem;
+        height: 1.5rem;
+        margin: auto 0.25rem -.5rem -1.75rem;
         text-align: right;
-        width: 2rem;
-        transform: rotate(45deg);
+        width: 1.5rem;
         @media (max-width: 37rem) {
           display: none;
         }
@@ -281,6 +282,18 @@ section.cta {
       scale: 1.05;
     }
   }
+}
+#banner {
+  background: lightyellow;
+  box-shadow: 0 0 3px silver;
+  font-size: .875rem;
+  left: 0;
+  padding: .5rem 1rem;
+  position: sticky;
+  right: 0;
+  text-align: center;
+  top: 0;
+  z-index: 100;
 }
 
 /* css/readme.css */
