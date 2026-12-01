@@ -77,7 +77,7 @@ We’ve each dedicated over two decades to shipping software used daily by
 
 <aside class="right">Pause or stop anytime.</aside>
 
-We bill on a **weekly subscription** ranging from **_$5,000 to $15,000_**,
+We bill on a **weekly subscription** ranging from **_$10,000 to $25,000_**,
 depending on pace and involvement. Week-to-week means **no long term
 commitments** and **no vendor lock-ins**. And by paying upfront for that week’s
 deliverables, **you retain ownership of the work we create for you**.
