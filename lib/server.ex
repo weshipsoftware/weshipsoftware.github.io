@@ -8,10 +8,13 @@ defmodule Server do
   plug(:not_found)
 
   def not_found(conn, _) do
-    case {html?(conn), path(conn)} do
-      {false, _} -> send_resp(conn, 404, "Not Found")
-      {true, nil} -> send_file(conn, 404, "#{@target}/404.html")
-      {true, file} -> send_file(conn, 200, file)
+    if html?(conn) do
+      case path(conn) do
+        nil -> send_file(conn, 404, "#{@target}/404.html")
+        file -> send_file(conn, 200, file)
+      end
+    else
+      send_resp(conn, 404, "Not Found")
     end
   end
 

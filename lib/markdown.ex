@@ -1,5 +1,6 @@
 defmodule Markdown do
   require Logger
+  require MDEx
 
   @source Application.compile_env!(:wss, :source)
   @target Application.compile_env!(:wss, :target)
@@ -27,9 +28,15 @@ defmodule Markdown do
     {source, target}
   end
 
-  defp html({source, target}), do: {source, target, render(source)}
+  defp html({source, target}) do
+    {source, target, render(source)}
+  rescue
+    error in File.Error ->
+      Logger.error("#{source}: #{Exception.message(error)}")
+      {source, target, nil}
+  end
 
-  defp render(source, context \\ []) do
+  def render(source, context \\ []) do
     data = File.read!(source)
 
     {yaml, markdown} =
@@ -43,21 +50,25 @@ defmodule Markdown do
 
     {template, context} =
       yaml
-      |> Map.new(fn {key, value} -> {String.to_atom(key), value} end)
-      |> Map.to_list()
+      |> Enum.map(fn {key, value} -> {String.to_atom(key), value} end)
       |> Keyword.merge(context)
-      |> Keyword.put(:include, &render("#{@source}/#{&1}", &2))
-      |> Keyword.pop_lazy(:layout, fn -> false end)
+      |> Keyword.pop(:layout, false)
+
+    # TODO: Remove this when MDEx supports Phoenix LiveView tags natively.
+    Code.ensure_loaded!(Phoenix.LiveView.TagEngine)
 
     html =
       markdown
-      |> EEx.eval_string(assigns: context)
-      |> MDEx.to_html!(render: [unsafe: true])
+      |> MDEx.to_heex!(assigns: context)
+      |> Phoenix.HTML.Safe.to_iodata()
+      |> IO.iodata_to_binary()
 
     if template,
       do: render("#{@source}/#{template}", Keyword.put(context, :inner_content, html)),
       else: html
   end
+
+  defp changed?({_, _, nil}), do: false
 
   defp changed?({_, target, html}) do
     File.read(target) != {:ok, html}

@@ -31,8 +31,9 @@ defmodule Mix.Tasks.Build do
   defp tree(dir) do
     dir
     |> File.ls!()
-    |> Enum.map(&"#{dir}/#{&1}")
-    |> Enum.map(&if File.dir?(&1), do: tree(&1), else: &1)
-    |> List.flatten()
+    |> Enum.map(&Path.join(dir, &1))
+    |> Enum.flat_map(fn path ->
+      if File.dir?(path), do: tree(path), else: [path]
+    end)
   end
 end
