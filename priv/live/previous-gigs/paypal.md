@@ -80,6 +80,6 @@ purchases without cash or a card on hand_**.
 
   How about an in-house **payment system of your own**?
 
-  <%= @include.("_cta-calendly.md", []) %>
+  {UI.include "_cta-calendly.md"}
 
 </section>

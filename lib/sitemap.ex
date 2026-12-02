@@ -6,11 +6,13 @@ defmodule Sitemap do
   @target Application.compile_env!(:wss, :target)
 
   def build(paths) do
-    paths
-    |> Enum.filter(&valid?/1)
-    |> Enum.map(&loc/1)
-    |> render()
-    |> then(&if changed?(&1), do: save(&1))
+    sitemap =
+      paths
+      |> Enum.filter(&valid?/1)
+      |> Enum.map(&loc/1)
+      |> render()
+
+    if changed?(sitemap), do: save(sitemap)
   end
 
   defp valid?(path),
@@ -35,8 +37,7 @@ defmodule Sitemap do
     """
   end
 
-  defp changed?(sitemap),
-    do: !File.exists?(@sitemap) || File.read!(@sitemap) != sitemap
+  defp changed?(sitemap), do: File.read(@sitemap) != {:ok, sitemap}
 
   defp save(sitemap) do
     Logger.info("Building sitemap.xml")

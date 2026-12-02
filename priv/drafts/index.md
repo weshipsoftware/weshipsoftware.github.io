@@ -72,6 +72,6 @@ _predictable timeline_ for a _reasonable rate_.
 
   **Let us know what you’re up to**.
 
-  <%= @include.("_cta-calendly.md", []) %>
+  {UI.include "_cta-calendly.md"}
 
 </section>

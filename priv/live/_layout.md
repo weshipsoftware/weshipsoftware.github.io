@@ -1,6 +1,8 @@
-<%
-  build_ts = round(System.os_time(:second) / 60)
-%>
+---
+pageTitle: "We Ship Software"
+pageClass: ""
+pageId: ""
+---
 
 <!DOCTYPE html>
 <html lang="en">
@@ -19,12 +21,12 @@
     <link rel="preload" as="font" type="font/woff2" href="/@/fonts/700i.woff2">
     <link rel="preload" as="font" type="font/woff2" href="/@/fonts/900.woff2">
     <link rel="preload" as="font" type="font/woff2" href="/@/fonts/note.woff2">
-    <link rel="stylesheet" href="/@/styles.css?<%= build_ts %>">
-    <script src="/@/async.js?<%= build_ts %>" async></script>
-    <script src="/@/defer.js?<%= build_ts %>" defer></script>
-    <title><%= assigns[:pageTitle] || "We Ship Software" %></title>
+    <link rel="stylesheet" href={UI.cache_path("/@/styles.css")}>
+    <script src={UI.cache_path("/@/async.js")} async></script>
+    <script src={UI.cache_path("/@/defer.js")} defer></script>
+    <title>{@pageTitle}</title>
   </head>
-  <body class="<%= assigns[:pageClass] %>" id="<%= assigns[:pageId] %>">
+  <body class={@pageClass} id={@pageId}>
     <main>
       <div id="banner">
         We have <strong>1 opening</strong> remaining for Q1 2027.
@@ -35,7 +37,7 @@
         <a href="/">ReadMe</a>
       </header>
       <article>
-        <%= @inner_content %>
+        {UI.render @inner_content}
       </article>
     </main>
   </body>

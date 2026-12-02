@@ -24,7 +24,8 @@ defmodule WSS.MixProject do
       {:bandit, "~> 1.15"},
       {:esbuild, "~> 0.10"},
       {:file_system, "~> 1.1"},
-      {:mdex, "~> 0.14"},
+      {:mdex, "~> 0.15"},
+      {:phoenix_live_view, "~> 1.2"},
       {:yaml_elixir, "~> 2.12"}
     ]
   end
