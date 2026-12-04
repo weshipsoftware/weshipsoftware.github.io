@@ -65,8 +65,9 @@ h1 {
   border-radius: 1px;
   color: white;
   display: inline-block;
+  font-family: headline, sans-serif;
   font-size: 2rem;
-  font-weight: 900;
+  font-weight: 700;
   margin: 2rem -0.25rem 1rem -0.25rem;
   padding: 0 .25rem;
   text-transform: uppercase;
@@ -93,15 +94,17 @@ h1 + p, article > p:first-of-type {
 
 h2 {
   color: crimson;
+  font-family: headline, sans-serif;
   font-size: 1.25rem;
-  font-weight: 900;
+  font-weight: 700;
   margin: 3rem 0 0.4rem 0;
   letter-spacing: -0.01em;
 }
 
 h3 {
+  font-family: headline, sans-serif;
   font-size: 1.25rem;
-  font-weight: 700;
+  font-weight: 500;
   font-variant: all-small-caps;
   margin: 1.5rem 0 0.4rem 0;
 }
