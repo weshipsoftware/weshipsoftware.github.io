@@ -1,6 +1,6 @@
 import Config
 
-source = "priv/live"
+source = "priv/published"
 target = "docs"
 
 config :esbuild,
@@ -16,8 +16,4 @@ config :esbuild,
     env: %{"NODE_PATH" => Path.expand("../deps", __DIR__)}
   ]
 
-config :wss,
-  domain: "https://weshipsoftware.com",
-  sitemap: "#{target}/sitemap.xml",
-  source: source,
-  target: target
+config :wss, source: source, target: target

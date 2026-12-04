@@ -1,4 +1,4 @@
-defmodule Watcher do
+defmodule WSS.Watcher do
   require Logger
   use GenServer
 
@@ -10,7 +10,7 @@ defmodule Watcher do
     {:ok, pid} = FileSystem.start_link(dirs: dirs)
     FileSystem.subscribe(pid)
     Logger.info("Watching for changes")
-    Mix.Task.rerun("build")
+    WSS.run(:all)
 
     {:ok, {nil, nil, nil, nil}}
   end
@@ -21,12 +21,12 @@ defmodule Watcher do
     time = System.os_time(:second)
     event = {path, dir, inode, time}
 
-    if dir == @target, do: Mix.Task.rerun("build", ["sitemap"])
+    if dir == @target, do: WSS.run(:sitemap)
 
     if dir == "priv" and (inode != previous_inode or time != previous_time) do
       case Path.extname(path) do
-        ext when ext in [".css", ".js"] -> Mix.Task.rerun("build", ["assets"])
-        ".md" -> Mix.Task.rerun("build", ["markdown"])
+        ext when ext in [".css", ".js"] -> WSS.run(:assets)
+        ".md" -> WSS.run(:markdown)
         _ -> :ok
       end
     end

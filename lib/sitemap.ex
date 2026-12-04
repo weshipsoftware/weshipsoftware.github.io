@@ -1,9 +1,9 @@
-defmodule Sitemap do
+defmodule WSS.Sitemap do
   require Logger
 
-  @domain Application.compile_env!(:wss, :domain)
-  @sitemap Application.compile_env!(:wss, :sitemap)
   @target Application.compile_env!(:wss, :target)
+  @sitemap "#{@target}/sitemap.xml"
+  @domain "https://weshipsoftware.com"
 
   def build(paths) do
     sitemap =

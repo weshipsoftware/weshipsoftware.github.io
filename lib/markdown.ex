@@ -1,4 +1,4 @@
-defmodule Markdown do
+defmodule WSS.Markdown do
   require Logger
   require MDEx
 
@@ -59,7 +59,7 @@ defmodule Markdown do
 
     html =
       markdown
-      |> MDEx.to_heex!(assigns: context)
+      |> MDEx.to_heex!(assigns: context, extension: [table: true])
       |> Phoenix.HTML.Safe.to_iodata()
       |> IO.iodata_to_binary()
 

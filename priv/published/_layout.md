@@ -2,6 +2,16 @@
 pageTitle: "We Ship Software"
 pageClass: ""
 pageId: ""
+fonts:
+  [
+    "text/400",
+    "text/400i",
+    "text/500",
+    "text/700",
+    "text/700i",
+    "text/900",
+    "handwriting/400",
+  ]
 ---
 
 <!DOCTYPE html>
@@ -14,16 +24,11 @@ pageId: ""
     <link rel="apple-touch-icon" href="/@/images/touch-icon.png">
     <link rel="icon" sizes="192x192" href="/@/images/touch-icon.png">
     <link rel="icon" type="image/x-icon" href="/@/images/favicon.ico">
-    <link rel="preload" as="font" type="font/woff2" href="/@/fonts/400.woff2">
-    <link rel="preload" as="font" type="font/woff2" href="/@/fonts/400i.woff2">
-    <link rel="preload" as="font" type="font/woff2" href="/@/fonts/500.woff2">
-    <link rel="preload" as="font" type="font/woff2" href="/@/fonts/700.woff2">
-    <link rel="preload" as="font" type="font/woff2" href="/@/fonts/700i.woff2">
-    <link rel="preload" as="font" type="font/woff2" href="/@/fonts/900.woff2">
-    <link rel="preload" as="font" type="font/woff2" href="/@/fonts/note.woff2">
-    <link rel="stylesheet" href={UI.cache_path("/@/styles.css")}>
-    <script src={UI.cache_path("/@/async.js")} async></script>
-    <script src={UI.cache_path("/@/defer.js")} defer></script>
+    <link :for={path <- @fonts} rel="preload" as="font" type="font/woff2"
+      href={"/@/fonts/#{path}.woff2"}>
+    <link rel="stylesheet" href={WSS.cache_path("/@/styles.css")}>
+    <script src={WSS.cache_path("/@/async.js")} async></script>
+    <script src={WSS.cache_path("/@/defer.js")} defer></script>
     <title>{@pageTitle}</title>
   </head>
   <body class={@pageClass} id={@pageId}>
@@ -37,7 +42,7 @@ pageId: ""
         <a href="/">ReadMe</a>
       </header>
       <article>
-        {UI.render @inner_content}
+        {WSS.render @inner_content}
       </article>
     </main>
   </body>

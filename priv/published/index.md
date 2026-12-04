@@ -24,7 +24,15 @@ We help **independent, product-led businesses** build the right thing, recover
 work that’s gone off track, and make sound technical decisions **without hiring
 a full team or handing the work to strangers**.
 
----
+<section class="cta">
+
+  What are you **building**? What’s **stuck**?
+
+  What **decision** do you need to make?
+
+  {WSS.include "_cta-calendly.md"}
+
+</section>
 
 ### Bespoke Software
 
@@ -49,8 +57,6 @@ get it shipping again.
 Make your next technical decisions **with confidence**. We’ll work with you to
 create a clear roadmap with a sound architecture and an actionable plan designed
 to grow with your business.
-
----
 
 ## A small studio, by design
 
@@ -81,15 +87,5 @@ We bill on a **weekly subscription** ranging from **_$10,000 to $25,000_**,
 depending on pace and involvement. Week-to-week means **no long term
 commitments** and **no vendor lock-ins**. And by paying upfront for that week’s
 deliverables, **you retain ownership of the work we create for you**.
-
-<section class="cta">
-
-  What are you **building**? What’s **stuck**?
-
-  What **decision** do you need to make?
-
-  {UI.include "_cta-calendly.md"}
-
-</section>
 
 — Jarrod & Richard

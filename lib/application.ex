@@ -1,5 +1,7 @@
-defmodule WSS do
+defmodule WSS.Application do
   use Application
+
+  alias WSS.{Server, Watcher}
 
   @source Application.compile_env!(:wss, :source)
   @target Application.compile_env!(:wss, :target)

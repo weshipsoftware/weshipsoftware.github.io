@@ -80,6 +80,6 @@ purchases without cash or a card on hand_**.
 
   How about an in-house **payment system of your own**?
 
-  {UI.include "_cta-calendly.md"}
+  {WSS.include "_cta-calendly.md"}
 
 </section>
