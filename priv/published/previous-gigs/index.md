@@ -5,13 +5,12 @@ pageClass: previous-gig
 pageId: index
 ---
 
-# Release Notes
+<p class="breadcrumbs">
+  <a href="/">Home</a> / Previous Gigs
+</p>
 
-We **de–risk software development** for our small roster of **independent,
-product–led clients** by building and shipping exactly what they need on a
-_predictable timeline_ for a _reasonable rate_.
-
-<br>
+Previous Gigs
+=============
 
 <!--- [Altman Vilandrie](#altman)-->
   <!--Track statistically significant brand health data.-->
@@ -37,15 +36,15 @@ _predictable timeline_ for a _reasonable rate_.
 <!--- [IDEXX Labs](#idexx)-->
   <!--Veterinarian diagnostic testing and training, now in AU.-->
 - [InCharge Energy](/previous-gigs/incharge-energy)
-  Millions of daily messages processed in realtime.
+  Millions of daily messages processed in real time.
 <!--- [Localytics](#localytics)-->
   <!--Use Twitter data to make smarter marketing decisions.-->
 <!--- [Mirion](#mirion)-->
   <!--Nuclear measurement and detection on a modern tech stack.-->
 <!--- [octoScope](#octoScope)-->
   <!--Test wifi performance with an iPhone.-->
-- [PayPal](#paypal)
-  Point–of–sale checkout with smartphones and BLE.
+- [PayPal](/previous-gigs/paypal)
+  Connected retail apps with point-of-sale to handle in-store purchases.
 <!--- [PrismHR](#prism)-->
   <!--Private–labeled enterprise HR mobile apps.-->
 <!--- [See Yourself Health](#seeyourselfhealth)-->
@@ -72,6 +71,6 @@ _predictable timeline_ for a _reasonable rate_.
 
   **Let us know what you’re up to**.
 
-  {UI.include "_cta-calendly.md"}
+  {WSS.include "_cta-calendly.md"}
 
 </section>

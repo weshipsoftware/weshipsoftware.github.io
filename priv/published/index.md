@@ -24,16 +24,6 @@ We help **independent, product-led businesses** build the right thing, recover
 work that’s gone off track, and make sound technical decisions **without hiring
 a full team or handing the work to strangers**.
 
-<section class="cta">
-
-  What are you **building**? What’s **stuck**?
-
-  What **decision** do you need to make?
-
-  {WSS.include "_cta-calendly.md"}
-
-</section>
-
 ### Bespoke Software
 
 <aside class="left">Have a unique workflow?</aside>
@@ -87,5 +77,15 @@ We bill on a **weekly subscription** ranging from **_$10,000 to $25,000_**,
 depending on pace and involvement. Week-to-week means **no long term
 commitments** and **no vendor lock-ins**. And by paying upfront for that week’s
 deliverables, **you retain ownership of the work we create for you**.
+
+<section class="cta">
+
+  What are you **building**? What’s **stuck**?
+
+  What **decision** do you need to make?
+
+  {WSS.include "_cta-calendly.md"}
+
+</section>
 
 — Jarrod & Richard

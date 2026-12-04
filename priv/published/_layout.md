@@ -35,15 +35,49 @@ fonts:
     <main>
       <div id="banner">
         We have <strong>1 opening</strong> remaining for Q1 2027.
-        <a href="mailto:email@weshipsoftware.com">Email</a> about booking.
+        <a href="mailto:email@weshipsoftware.com">Contact us</a> about booking.
       </div>
       <header>
-        <a href="mailto:email@weshipsoftware.com">email@weshipsoftware.com</a>
-        <a href="/">ReadMe</a>
+        <div id="logo">
+          <span></span>
+          <div>
+            <span>We Ship</span>
+            <span>Software</span>
+          </div>
+        </div>
       </header>
       <article>
         {WSS.render @inner_content}
       </article>
+      <footer>
+        <p id="mark">
+          <span></span>
+          WSS
+        </p>
+        <!--<p>
+          <a href="/">ReadMe</a>
+          <a href="/previous-gigs">Previous Gigs</a>
+          <a href="https://calendly.com/email-weshipsoftware/30min">Calendly</a>
+        </p>-->
+        <p>
+          <small>
+            Copyright © {Date.utc_today().year} We Ship Software, LLC.
+            <br>
+            <a href="mailto:email@weshipsoftware.com">email@weshipsoftware.com</a>
+          </small>
+        </p>
+        <p id="socials">
+          <a href="https://github.com/weshipsoftware">
+            <img src="/@/images/footer/github.svg" alt="GitHub">
+          </a>
+          <a href="https://www.linkedin.com/company/weshipsoftware">
+            <img src="/@/images/footer/linkedin.svg" alt="LinkedIn">
+          </a>
+          <a href="https://www.youtube.com/@weshipsoftware">
+            <img src="/@/images/footer/youtube.svg" alt="YouTube">
+          </a>
+        </p>
+      </footer>
     </main>
   </body>
 </html>

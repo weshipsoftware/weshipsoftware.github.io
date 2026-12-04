@@ -27,10 +27,9 @@ a {
 article {
   margin: auto;
   max-width: 32rem;
-  padding: 0 1.5rem 7rem 1.5rem;
+  padding: 0 1.5rem 3rem 1.5rem;
   position: relative;
-
-  @media (max-width: 45rem) {padding-bottom: 3rem}
+  padding-top: 3rem;
 
   *:first-child {margin-top: 0}
 }
@@ -60,14 +59,75 @@ aside {
 
 body {margin: 0}
 
+footer {
+  background-color: ghostwhite;
+  box-shadow: 0 0 3px gray;
+  padding: 1rem;
+  padding-bottom: 1.5rem;
+  text-align: center;
+  width: calc(100% - 2rem);
+
+  p {
+    line-height: 1em;
+    margin-bottom: 0;
+    margin-top: 1rem;
+
+    a {
+      margin: 0 .25rem;
+      text-decoration: none;
+      text-decoration-color: black;
+
+      &:hover {
+        background: black;
+        color: white;
+      }
+    }
+  }
+
+  p#mark {
+    color: black;
+    font-family: headline, sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+
+    span {
+      display: block;
+      background-color: black;
+      background-image: url("/@/images/logo/ghostwhite.svg");
+      background-position: center .4rem;
+      background-size: 1.3rem;
+      background-repeat: no-repeat;
+      border-radius: 17.5%;
+      height: 3rem;
+      margin: auto;
+      width: 3rem;
+    }
+  }
+
+  p#socials {
+    a {
+      display: inline-block;
+      text-decoration: none;
+      transition: all 0.1s ease-in-out;
+
+      &:hover {
+        background: transparent;
+        scale: 1.1;
+      }
+
+      img {height: 1.5rem}
+    }
+  }
+}
+
 h1 {
   background: black;
   border-radius: 1px;
   color: white;
   display: inline-block;
-  font-family: headline, sans-serif;
+  /*font-family: headline, sans-serif;*/
   font-size: 2rem;
-  font-weight: 700;
+  font-weight: 800;
   margin: 2rem -0.25rem 1rem -0.25rem;
   padding: 0 .25rem;
   text-transform: uppercase;
@@ -94,48 +154,57 @@ h1 + p, article > p:first-of-type {
 
 h2 {
   color: crimson;
-  font-family: headline, sans-serif;
+  /*font-family: headline, sans-serif;*/
   font-size: 1.25rem;
-  font-weight: 700;
+  font-weight: 800;
   margin: 3rem 0 0.4rem 0;
   letter-spacing: -0.01em;
 }
 
 h3 {
-  font-family: headline, sans-serif;
+  /*font-family: headline, sans-serif;*/
   font-size: 1.25rem;
-  font-weight: 500;
+  font-weight: 700;
   font-variant: all-small-caps;
   margin: 1.5rem 0 0.4rem 0;
 }
 
 header {
+  display: none;
+  border-bottom: .25rem solid whitesmoke;
   margin: auto;
   max-width: 32rem;
-  padding: 2.33rem 1.5rem 3rem 1.5rem;
-  text-transform: lowercase;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  margin-bottom: 3rem;
 
-  a {
-    color: silver;
-    margin-right: 1.5rem;
-    text-decoration: none;
+  div#logo {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
 
-    &:first-child {
-      color: mediumblue;
+    & > span {
+      background-color: indigo;
+      background-image: url("/@/images/logo/white.svg");
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-size: 7rem;
+      border-radius: 17.5%;
+      height: 10rem;
+      width: 10rem;
+    }
 
-      &:before {
-        background-image: url('/@/images/logo.svg');
-        background-size: contain;
-        background-position: center center;
-        background-repeat: no-repeat;
-        content: "";
-        display: inline-block;
-        height: 1.5rem;
-        margin: auto 0.25rem -.5rem -1.75rem;
-        text-align: right;
-        width: 1.5rem;
+    & > div {
+      display: flex;
+      flex-direction: column;
+      font-family: headline, sans-serif;
+      font-size: 4.5rem;
+      font-weight: 800;
 
-        @media (max-width: 37rem) {display: none}
+      span {
+        color: black;
+        line-height: 1em;
       }
     }
   }
@@ -173,7 +242,7 @@ ol, ul {
     display: inline;
 
     &:after {
-      content: " \a";
+      content: "\a";
       white-space: pre;
     }
   }
@@ -183,18 +252,19 @@ p {margin: 0 0 0.4rem 0}
 
 section.cta {
   background: mintcream;
-  border: 3px solid green;
+  border: 3px solid forestgreen;
   border-width: .25rem 0;
   border-radius: .25rem;
-  box-shadow: 0 0 3px green;
+  box-shadow: 0 0 3px forestgreen;
   margin: 3rem 0;
-  padding: 1.5rem;
+  padding: 1rem;
+  padding-bottom: .6rem;
   text-align: center;
 
   &:last-child {margin-bottom: 0}
 
   a {
-    background: green;
+    background: forestgreen;
     border-radius: .25rem;
     box-shadow: 0 0 3px slateblue;
     color: white;
@@ -213,8 +283,9 @@ section.cta {
 }
 
 #banner {
-  background: lightyellow;
-  box-shadow: 0 0 3px silver;
+  background: black;
+  box-shadow: 0 0 3px black;
+  color: white;
   font-size: .875rem;
   left: 0;
   padding: .5rem 1rem;
@@ -223,4 +294,37 @@ section.cta {
   text-align: center;
   top: 0;
   z-index: 100;
+
+  a {
+    text-decoration-color: white;
+
+    &:hover {
+      background: white;
+      color: black !important;
+    }
+  }
+}
+
+p.breadcrumbs {
+  color: silver;
+  font-size: .875rem !important;
+  margin-top: -1.5rem !important;
+  margin-bottom: -.5rem !important;
+
+  a {
+    color: black;
+    text-decoration-color: gray;
+
+    &:hover {background: black}
+  }
+}
+
+.youtube-video {
+  aspect-ratio: 16 / 9;
+  box-shadow: 0 0 3px black;
+  display: block;
+  height: auto;
+  margin: 1rem 0;
+  margin-left: -.5rem;
+  width: calc(100% + 1rem);
 }

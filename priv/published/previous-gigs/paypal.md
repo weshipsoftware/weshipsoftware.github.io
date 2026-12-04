@@ -4,6 +4,10 @@ pageClass: previous-gig
 pageId: paypal
 ---
 
+<p class="breadcrumbs">
+  <a href="/">Home</a> / <a href="/previous-gigs/">Previous Gigs</a> / PayPal
+</p>
+
 PayPal
 ======
 Jarrod built iOS and Android Retailer SDKs for **PayPal**, helping retailers

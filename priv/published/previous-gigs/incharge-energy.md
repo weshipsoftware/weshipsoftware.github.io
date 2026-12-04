@@ -4,6 +4,10 @@ pageClass: previous-gig
 pageId: ev-charging
 ---
 
+<p class="breadcrumbs">
+  <a href="/">Home</a> / <a href="/previous-gigs/">Previous Gigs</a> / InCharge Energy
+</p>
+
 InCharge Energy
 ===============
 Richard helped **InCharge Energy** ingest, store, and analyze **_millions of
