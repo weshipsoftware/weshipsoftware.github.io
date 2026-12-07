@@ -4,6 +4,11 @@ pageClass: previous-gig
 pageId: smartpay
 ---
 
+<p class="breadcrumbs">
+  <a href="/">Home</a> / <a href="/previous-gigs/">Previous Gigs</a> / Cumberland Farms
+</p>
+
+
 Cumberland Farms
 ===============
 Richard helped **Cumberland Farms** build SmartPay Rewards which has generated more than **_[$5 billion in sales](https://cstoredecisions.com/eg-american-launches-smartpay-promotion/)_**.
@@ -38,12 +43,12 @@ From friends and family launch, to public release, to scaling the application in
 
 <section class="cta">
 
-  Do you want to build a **data pipeline** that scales?
+  Do you need **go-to engineers** that can maintain your existing code?
 
-  Do you want a secure and reliable solution with **99.9% uptime**?
+  Want to **increase customer engagement** with targeted features?
 
-  Are you looking to provide **valuable insights** to your customers?
+  Are you looking to build **resilient and scaleable infrastructure**?
 
-  <%= @include.("_cta-calendly.md", []) %>
+  {WSS.include "_cta-calendly.md"}
 
 </section>
