@@ -128,7 +128,7 @@ h1 {
   /*font-family: headline, sans-serif;*/
   font-size: 2rem;
   font-weight: 800;
-  margin: 2rem -0.25rem 1rem -0.25rem;
+  margin: 2rem -0.25rem 2rem -0.25rem;
   padding: 0 .25rem;
   text-transform: uppercase;
   transform: rotate(-1deg);
@@ -148,7 +148,7 @@ h1 {
 
 h1 + p, article > p:first-of-type {
   font-size: 1.25rem;
-  margin: 1rem 0;
+  margin: 0 0 1rem 0;
   padding: 0;
 }
 
@@ -218,6 +218,9 @@ hr {
 }
 
 hr + h1, hr + h2, hr + h3 {margin-top: 0}
+
+html {background: ghostwhite}
+main {background: white}
 
 mark, strong em {
   background: yellow;
