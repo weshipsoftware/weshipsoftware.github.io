@@ -27,6 +27,7 @@ fonts:
     <link :for={path <- @fonts} rel="preload" as="font" type="font/woff2"
       href={"/@/fonts/#{path}.woff2"}>
     <link rel="stylesheet" href={WSS.cache_path("/@/styles.css")}>
+    <script async src="https://plausible.io/js/pa-8nTgQuke-dyGyCMrKZWDY.js"></script>
     <script src={WSS.cache_path("/@/async.js")} async></script>
     <script src={WSS.cache_path("/@/defer.js")} defer></script>
     <title>{@pageTitle}</title>
