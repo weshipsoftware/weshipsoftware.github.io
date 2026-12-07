@@ -5,41 +5,53 @@ pageId: smartpay
 ---
 
 <p class="breadcrumbs">
-  <a href="/">Home</a> / <a href="/previous-gigs/">Previous Gigs</a> / Cumberland Farms
+  <a href="/">Home</a>
+  / <a href="/previous-gigs/">Previous Gigs</a>
+  / Cumberland Farms
 </p>
-
 
 Cumberland Farms
 ===============
-Richard helped **Cumberland Farms** build SmartPay Rewards which has generated more than **_[$5 billion in sales](https://cstoredecisions.com/eg-american-launches-smartpay-promotion/)_**.
+Richard helped **Cumberland Farms** scale _SmartPay Rewards_, which has since
+handled more than **_[$5 billion in sales](https://cstoredecisions.com/eg-american-launches-smartpay-promotion/)_**.
 
 <aside class="right">
-  
+  Save 10¢/gallon by paying directly from a bank account.
 </aside>
 
-Cumberland Farms owns and operates 1,500+ convenience stores and fuel retailers across the United States. In 2013, they launched SmartPay Rewards, an app that incentivizes customer loyalty and engagment with savings, promotions, and rewards.
+Cumberland Farms operates more than 1,500 convenience and fuel locations
+nationwide. It launched SmartPay in 2013 as a **pay-at-the-pump** app to offer
+customers savings, promotions, and other perks.
 
-In 2013, Richard joined the SmartPay Rewards team as additional support. Six months later he was the leading the software development team.
-
+Richard joined the SmartPay team as an engineer in 2013. Within six
+months, he was **leading development across the platform**.
 
 The Challenge
 -------------
-1. Maintain existing code base.
-2. Build out targeted features and apps.
-3. Reliably scale to handle the growing demand.
+1. Keep the **early platform reliable** for existing customers.
+2. Launch a **rewards program** and **add in-store promotions**.
+3. Scale the platform to **meet growing demand**.
 
 The Solution
 ------------
-From 2013 through 2017, Richard was brought on to SmartPay Rewards as the go-to engineer for maintaining their infrastructure, APIs, third-party integrations, and their iOS, Android, and mobile web applications. His work led to increased customer engagement through new features such as a rewards program, the addition of in-store promotions, and an overhaul of their in-app maps focused on user experience. Richard also led the development of two new iOS and Android apps for their business customers, enabling fleet owners to have a better expereince tailored to their needs. Richard was single-handedly responsible for implementing a resilient and scaleable multi-node infrastructure, that could increase available bandwidth on-demand. That infrastructure went on to serve hundreds of stores, thousands of pumps, and hundreds of thousands of users.
+From 2013 to 2017, Richard was a **go-to engineer** for SmartPay, maintaining
+its infrastructure, APIs, third-party integrations, and apps.
 
-<aside class="left"> 
+He expanded SmartPay with a **rewards program** and **in-store promotions**,
+helping evolve the program from **_SmartPay_** into **_SmartPay Rewards_**.
 
-</aside>
+Richard also led development of new mobile apps for business customers, **giving
+fleet owners an experience tailored to their needs**.
 
+To support the resulting rapid growth, he built a resilient, multi-node
+infrastructure that scales on demand. It now serves **hundreds of
+stores**, **thousands of pumps**, and **hundreds of thousands of users**.
 
 The Result
 ----------
-From friends and family launch, to public release, to scaling the application infrastructure, Richard helped build SmartPay Rewards for success. SmartPay Rewards has added billions of dollars in revenue for Cumberland Farms and saved their customers millions of dollars.
+Richard helped take SmartPay Rewards from a friends-and-family launch to a
+mature platform **_handling billions in sales for Cumberland Farms_** while **saving
+its customers millions of dollars**.
 
 <section class="cta">
 
@@ -47,7 +59,7 @@ From friends and family launch, to public release, to scaling the application in
 
   Want to **increase customer engagement** with targeted features?
 
-  Are you looking to build **resilient and scaleable infrastructure**?
+  Are you looking to build **resilient and scalable infrastructure**?
 
   {WSS.include "_cta-calendly.md"}
 

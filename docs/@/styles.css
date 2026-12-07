@@ -373,14 +373,6 @@ ul {
   li {
     margin-bottom: 0.4rem;
   }
-  li > a,
-  li > strong {
-    display: inline;
-    &:after {
-      content: "\a";
-      white-space: pre;
-    }
-  }
 }
 p {
   margin: 0 0 0.4rem 0;
