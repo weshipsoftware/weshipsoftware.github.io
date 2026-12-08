@@ -167,6 +167,7 @@ a {
   margin: 0 -0.125rem;
   padding: 0 0.125rem;
   text-decoration-color: mediumblue;
+  text-decoration-thickness: 2.5px;
   &:hover {
     background: mediumblue;
     border-radius: 1px;
@@ -440,7 +441,7 @@ p.breadcrumbs {
   margin-bottom: -.5rem !important;
   a {
     color: black;
-    text-decoration-color: gray;
+    text-decoration-color: black;
     &:hover {
       background: black;
     }
