@@ -61,7 +61,7 @@ body {margin: 0}
 
 footer {
   background-color: ghostwhite;
-  box-shadow: 0 0 3px gray;
+  border-top: 1px dashed black;
   padding: 1rem;
   padding-bottom: 1.5rem;
   text-align: center;

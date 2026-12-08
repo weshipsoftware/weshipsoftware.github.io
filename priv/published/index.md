@@ -5,9 +5,8 @@ pageId: readme
 ---
 
 **_We Ship Software_** is a small-batch internet studio run by
-[Jarrod Taylor](https://jarrodtaylor.me) &
-[Richard Rissanen](https://richard.is)
-focused on one thing: **shipping software**.
+[Jarrod Taylor][jt] & [Richard Rissanen][rr] focused on one thing:
+**shipping software**.
 
 <aside class="right">
   <p>Hiring sites<br/>are broken.</p>
@@ -48,8 +47,8 @@ Make your next technical decisions **with confidence**. We’ll work with you to
 create a clear roadmap with a sound architecture and an actionable plan designed
 to grow with your business.
 
-## A small studio, by design
-
+A small studio, by design
+-------------------------
 <aside class="right">Lower overhead, higher impact.</aside>
 
 **We keep our client roster small** so we can manage, architect, and build
@@ -57,22 +56,25 @@ your project ourselves, **_hands-on from start to finish_**. Our **focused,
 direct collaboration** means fewer handoffs, less coordination, less context
 loss, and faster decisions.
 
-## Proven experience, real-world impact
-
-We’ve each dedicated over two decades to shipping software used daily by
+Proven experience, real-world impact
+------------------------------------
+We've each dedicated over two decades to shipping software used daily by
 **thousands of companies** and **millions of customers**.
 
-<aside class="right">Check back soon for more.</aside>
+- [Cumberland Farms](/previous-gigs/cumberland-farms)<br>
+  Grew Cumberland Farms’ SmartPay into a rewards platform handling billions in
+  revenue.
+- [InCharge Energy](/previous-gigs/incharge-energy)<br>
+  Scaled InCharge Energy’s data pipeline to process hundreds of millions of
+  EV-charger messages daily with real-time insights.
+- [PayPal](/previous-gigs/paypal)<br>
+  Developed mobile SDKs that let retailers add PayPal-powered in-store payments
+  to their mobile apps.
 
-- [Cumberland Farms](/previous-gigs/cumberland-farms)
-  Billions of dollars in revenue.
-- [InCharge Energy](/previous-gigs/incharge-energy)
-  Millions of daily messages processed in real time.
-- [PayPal](/previous-gigs/paypal)
-  Connected retail apps with point-of-sale to handle in-store purchases.
+… and [plenty more](/previous-gigs).
 
-## Straightforward, weekly pricing
-
+Straightforward, weekly pricing
+-------------------------------
 <aside class="right">Pause or stop anytime.</aside>
 
 We bill on a **weekly subscription** ranging from **_$10,000 to $25,000_**,
@@ -91,3 +93,6 @@ deliverables, **you retain ownership of the work we create for you**.
 </section>
 
 — Jarrod & Richard
+
+[jt]: https://jarrodtaylor.me
+[rr]: https://richard.is

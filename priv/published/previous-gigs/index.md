@@ -11,7 +11,6 @@ pageId: index
 
 Previous Gigs
 =============
-
 <!--- [Altman Vilandrie](#altman)-->
   <!--Track statistically significant brand health data.-->
 <!--- [The Baupost Group](#baupost)-->
@@ -23,28 +22,32 @@ Previous Gigs
 <!--- [CloudHealth](#cloudhealth)-->
   <!--Understand and optimize cloud server resources.-->
   <!--<aside class="left">SmartPay<br>has processed billions in payments.</aside>-->
-<!--- [Cumberland Farms/SmartPay](#smartpay)-->
-  <!--Pay–at–the–pump with your phone.-->
+- [Cumberland Farms](/previous-gigs/cumberland-farms)<br>
+  Grew Cumberland Farms’ SmartPay into a rewards platform handling billions in
+  revenue.
 <!--- [DentaQuest](#dentaquest)-->
   <!--HIPAA–compliant, on–site patient PII tracking for dentists.-->
 <!--- [eKwipper](/release-notes/ekwipper)-->
   <!--Discounted groceries at the register with your smartphone.-->
-<!--- [Fidelity](#fidelity)-->
-  <!--Customized finance apps for universities and corporate sponsors.-->
+- [Fidelity](/previous-gigs/fidelity)<br>
+  Helped build a customization platform for Fidelity’s Bloom app, reaching
+  tens of thousands of students and employer plans.
 <!--- [Front Porch](#frontporch)-->
   <!--R&D/mobile ad prototypes to pay for free hotspot wifi.-->
 <!--- [IDEXX Labs](#idexx)-->
   <!--Veterinarian diagnostic testing and training, now in AU.-->
-- [InCharge Energy](/previous-gigs/incharge-energy)
-  Millions of daily messages processed in real time.
+- [InCharge Energy](/previous-gigs/incharge-energy)<br>
+  Scaled InCharge Energy's data pipeline to process hundreds of millions of
+  EV-charger messages daily with real-time insights.
 <!--- [Localytics](#localytics)-->
   <!--Use Twitter data to make smarter marketing decisions.-->
 <!--- [Mirion](#mirion)-->
   <!--Nuclear measurement and detection on a modern tech stack.-->
 <!--- [octoScope](#octoScope)-->
   <!--Test wifi performance with an iPhone.-->
-- [PayPal](/previous-gigs/paypal)
-  Connected retail apps with point-of-sale to handle in-store purchases.
+- [PayPal](/previous-gigs/paypal)<br>
+  Developed mobile SDKs that let retailers add PayPal-powered in-store payments
+  to their mobile apps.
 <!--- [PrismHR](#prism)-->
   <!--Private–labeled enterprise HR mobile apps.-->
 <!--- [See Yourself Health](#seeyourselfhealth)-->

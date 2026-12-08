@@ -4,100 +4,67 @@ pageClass: previous-gig
 pageId: fidelity
 ---
 
-
-
 <p class="breadcrumbs">
   <a href="/">Home</a>
   / <a href="/previous-gigs/">Previous Gigs</a>
   / Fidelity
 </p>
 
-
-
-Fidelity Investments
-====================
+Fidelity
+========
 Jarrod helped **Fidelity** build a _scalable configuration system_ for
 **Bloom**, its behavioral-finance app, enabling tailored, **_private-label
-versions for university and corporate sponsors_**.
+versions for partners_**.
 
 Bloom paired separate “Save” and “Spend” brokerage accounts with round-ups,
-debit-card cash back, and savings matches—including a 10-cent cash-back reward.
-Universities and corporate sponsors wanted to offer the app under their own
-brands, with features tailored to their needs.
-
-
+savings matches, and a 10¢ debit-card cash back reward. Partners wanted to offer
+the Bloom app **under their own brands**, with features tailored to their needs.
 
 The Challenge
 -------------
-1. Let partners customize the app’s branding and features.
-2. Update partner-specific settings remotely.
-3. Produce a distinct build for each partner.
-
-<!-- 2022-2024 -->
+1. Let partners **customize** the app’s branding and features.
+2. Update partner-specific settings **remotely**.
+3. Produce a **distinct build for each partner**.
 
 The Solution
 ------------
-Over four months, Jarrod worked alongside a team of point-of-sale engineers to
-create a new way for retailers to integrate PayPal’s services into their stores.
-
-### In-App Services
+From 2022 to 2024, Jarrod worked with Bloom’s team to design and build a system
+that let each partner customize its branding, assets, features, app releases,
+and on-site promotions.
 
 <aside class="right">
-  <strong>Minor setback:</strong><br/>
-  Apple released Swift as this project was in development.
-  Jarrod quickly ported the iOS code to the new language and still managed
-  to ship on time.
+  Apple’s review process added another hurdle: each partner-branded version had
+  to be approved as a separate app.
 </aside>
 
-While PayPal’s services were already built, tested, and in use in PayPal’s own
-mobile apps, the APIs for those services were undocumented, and the people who
-designed them had been shuffled through dozens of teams over the years.
+A web portal let partners **manage their branding and assets**, while an asset
+server **delivered those assets to each app at runtime**.
 
-As part of this internal PayPal project, Jarrod **documented the APIs by
-analyzing traffic** between PayPal’s mobile apps and internal services and
-**tracked down the developers** who built them to fill in the details.
+Feature flags let each partner **enable or disable specific features**, creating
+a version of Bloom tailored to its needs.
 
-He then built a pair of mobile Retailer SDKs for iOS and Android that made those
-services **embeddable**, **configurable**, and **easily accessible** for the
-developers at PayPal’s retail partners.
+A custom build pipeline **prepared partner-specific app releases** and included
+the store assets managed through the portal.
 
-### In-Store Payments
-
-Working with a team of point-of-sale engineers, Jarrod developed a way for
-phones to **interface with cash registers**.
-
-Cashiers could ring up items and have the register **send the total via
-Bluetooth** to the shopper’s phone running the retailer’s app built around the
-PayPal Retailer SDK. The SDK would then **create a transaction on PayPal** for
-that amount and display a **QR code on the phone** for the cashier to scan.
-Scanning the QR code **logged the transaction for settlement** during the next
-nightly reconciliation, when the **retailer would receive payment from the
-shopper’s PayPal account**.
-
-### In-House Testing
-
-The team did a **dry run at the in-house Starbucks at PayPal HQ**, where
-employees purchased coffee using prototype mobile apps hooked up to their
-company accounts.
-
-
+QR codes placed at partner locations **linked users to the corresponding version
+of Bloom**.
 
 The Result
 ----------
-Major retailers such as **Walmart**, **Best Buy**, **Target**, **Home Depot**,
-and **Sephora** updated their point-of-sale systems and rolled out updated apps
-built on the PayPal Retailer SDK, giving shoppers a way to **_make in-person
-purchases without cash or a card on hand_**.
+Fidelity launched the system under _Fidelity Financial Forward for Universities_
+at the **University of Kentucky** and the **University of North Carolina at
+Charlotte**, **_enrolling about 50,000 students in its first year_**. Students
+could earn up to $250 each semester by completing financial-literacy modules,
+with the rewards deposited directly into their accounts.
 
+Corporate sponsors, beginning with **CVS Health**, added features tailored to
+their workplace benefits programs. The system eventually **_supported about
+26,000 employer plans_** before being integrated into Fidelity’s flagship app.
 
 
 <section class="cta">
 
-  Are you looking to **revamp your payment system**?
-
-  Do you want an SDK your **customers can embed in their own apps**?
-
-  How about an in-house **payment system of your own**?
+  Are you looking to **private-label your product**?
 
   {WSS.include "_cta-calendly.md"}
 
