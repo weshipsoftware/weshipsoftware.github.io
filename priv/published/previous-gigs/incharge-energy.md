@@ -27,9 +27,9 @@ through InCharge Energy’s asset management platform.
 
 The Challenge
 -------------
-1. Reliably scale to handle the growing demand.
-2. Connect new chargers without manually onboarding one-by-one.
-3. Provide accurate, real-time insights for customers.
+1. **Reliably scale** to handle the growing demand.
+2. Connect new chargers **without manually onboarding one-by-one**.
+3. Provide accurate, real-time **insights for customers**.
 
 The Solution
 ------------
