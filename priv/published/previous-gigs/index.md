@@ -48,6 +48,9 @@ Previous Gigs
 - [PayPal](/previous-gigs/paypal)<br>
   Developed mobile SDKs that let retailers add PayPal-powered in-store payments
   to their mobile apps.
+
+- [Zipcar](/previous-gigs/zipcar)<br>
+  Kept aging infrastructure reliable, rebuilt core services, and increased other team members productivity.
 <!--- [PrismHR](#prism)-->
   <!--Private–labeled enterprise HR mobile apps.-->
 <!--- [See Yourself Health](#seeyourselfhealth)-->
