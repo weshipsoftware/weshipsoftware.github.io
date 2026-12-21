@@ -1,20 +1,21 @@
 ---
 layout: _layout.md
+pageTitle: We Ship Software / Previous Gigs / Fidelity
 pageClass: previous-gig
 pageId: fidelity
+breadcrumbs:
+  - We Ship Software: "/"
+  - Previous Gigs: "/previous-gigs"
+  - Fidelity: null
 ---
 
-<p class="breadcrumbs">
-  <a href="/">Home</a>
-  / <a href="/previous-gigs/">Previous Gigs</a>
-  / Fidelity
-</p>
+{WSS.breadcrumbs @breadcrumbs}
 
 Fidelity
 ========
 Jarrod helped **Fidelity** build a _scalable configuration system_ for
-**Bloom**, its behavioral-finance app, enabling tailored, **_private-label
-versions for partners_**.
+**Bloom**, its behavioral-finance app, enabling tailored, ==private-label
+versions for partners==.
 
 Bloom paired separate “Save” and “Spend” brokerage accounts with round-ups,
 savings matches, and a 10¢ debit-card cash back reward. Partners wanted to offer
@@ -53,13 +54,13 @@ The Result
 ----------
 Fidelity launched the system under _Fidelity Financial Forward for Universities_
 at the **University of Kentucky** and the **University of North Carolina at
-Charlotte**, **_enrolling about 50,000 students in its first year_**. Students
+Charlotte**, ==enrolling about 50,000 students in its first year==. Students
 could earn up to $250 each semester by completing financial-literacy modules,
 with the rewards deposited directly into their accounts.
 
 Corporate sponsors, beginning with **CVS Health**, added features tailored to
-their workplace benefits programs. The system eventually **_supported about
-26,000 employer plans_** before being integrated into Fidelity’s flagship app.
+their workplace benefits programs. The system eventually ==supported about
+26,000 employer plans== before being integrated into Fidelity’s flagship app.
 
 
 <section class="cta">

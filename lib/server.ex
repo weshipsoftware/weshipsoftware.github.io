@@ -7,7 +7,7 @@ defmodule WSS.Server do
   plug(Plug.Static, at: "/", from: @target)
   plug(:not_found)
 
-  def not_found(conn, _) do
+  defp not_found(conn, _) do
     if html?(conn) do
       case path(conn) do
         nil -> send_file(conn, 404, "#{@target}/404.html")

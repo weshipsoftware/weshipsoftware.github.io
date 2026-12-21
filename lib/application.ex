@@ -7,6 +7,9 @@ defmodule WSS.Application do
   @target Application.compile_env!(:wss, :target)
 
   def start(_type, _args) do
+    # TODO: Remove this when MDEx supports Phoenix LiveView tags natively.
+    Code.ensure_loaded!(Phoenix.LiveView.TagEngine)
+
     children = [
       {Bandit, plug: Server},
       {Watcher, [@source, @target]}

@@ -6,7 +6,7 @@
 ---
 
 
-**_We Ship Software_** is a small development agency run by
+==We Ship Software== is a small development agency run by
 [Jarrod Taylor][jt.me] & [Richard Rissanen][rr.is] focused on one thing:
 **shipping software**.
 
@@ -26,7 +26,7 @@ _And we’re really fucking good at it._
 - [The Thing About Small Agencies](#the-thing-about-small-agencies)
 - [Why You Will Hire Us](#why-you-will-hire-us)
 - [What We Will Do For You](#what-we-will-do-for-you)
-- [**_Get In Touch_**](mailto:email@weshipsoftware.com)
+- [==Get In Touch==](mailto:email@weshipsoftware.com)
 - [Frequently Asked Questions](#faqs)
 
 ---
@@ -142,7 +142,7 @@ Talk us through your idea. _We’ll figure out how to make it._
   What We Will Do For You
 </h2>
 
-### Assessment & Roadmap **_$12,000_**
+### Assessment & Roadmap ==$12,000==
 
 <aside class="left">
   Do this before hiring more programmers.
@@ -168,7 +168,7 @@ scalability, devops & infrastructure, and documentation.
 You’ll get a detailed report of where your structural
 weaknesses are with a **solid, actionable plan** to fix them.
 
-### Hands–On, Bespoke Development **_$4,000/week_**
+### Hands–On, Bespoke Development ==$4,000/week==
 
 _For execs with fresh ideas:_ We’ll translate your business plan into
 production code and **get it out to your customers**.
@@ -187,7 +187,7 @@ rest of your business.
 Once the project wraps and you’re happy with our work, we can set up ongoing
 support for a reasonable rate.
 
-### Technical Advisory **_$1,500/month_**
+### Technical Advisory ==$1,500/month==
 
 _For companies not yet ready for a CTO:_ We’ll add technical guidance and
 architectural oversight for your tech organization so you can **provide

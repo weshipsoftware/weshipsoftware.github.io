@@ -1,18 +1,21 @@
 ---
 layout: _layout.md
+pageTitle: We Ship Software / Previous Gigs / PayPal
 pageClass: previous-gig
 pageId: paypal
+breadcrumbs:
+  - We Ship Software: "/"
+  - Previous Gigs: "/previous-gigs"
+  - PayPal: null
 ---
 
-<p class="breadcrumbs">
-  <a href="/">Home</a> / <a href="/previous-gigs/">Previous Gigs</a> / PayPal
-</p>
+{WSS.breadcrumbs @breadcrumbs}
 
 PayPal
 ======
 Jarrod built iOS and Android Retailer SDKs for **PayPal**, helping retailers
-connect their apps to point-of-sale systems and **_accept mobile payments
-in-store_**.
+connect their apps to point-of-sale systems and ==accept mobile payments
+in-store==.
 
 In 2014, PayPal set out to let shoppers pay in stores through participating
 retailers’ mobile apps. Jarrod joined the effort at PayPal’s San Jose
@@ -73,8 +76,8 @@ The Result
 ----------
 Major retailers such as **Walmart**, **Best Buy**, **Target**, **Home Depot**,
 and **Sephora** updated their point-of-sale systems and rolled out updated apps
-built on the PayPal Retailer SDK, giving shoppers a way to **_make in-person
-purchases without cash or a card on hand_**.
+built on the PayPal Retailer SDK, giving shoppers a way to ==make in-person
+purchases without cash or a card on hand==.
 
 <section class="cta">
 
