@@ -24,22 +24,22 @@ Previous Gigs
   <!--Understand and optimize cloud server resources.-->
   <!--<aside class="left">SmartPay<br>has processed billions in payments.</aside>-->
 - [Cumberland Farms](/previous-gigs/cumberland-farms)<br>
-  Grew Cumberland Farms’ SmartPay into a rewards platform handling billions in
-  revenue.
+  Scaled SmartPay Rewards into a platform that has handled more than $5 billion
+  in sales and saved customers millions.
 <!--- [DentaQuest](#dentaquest)-->
   <!--HIPAA–compliant, on–site patient PII tracking for dentists.-->
 <!--- [eKwipper](/release-notes/ekwipper)-->
   <!--Discounted groceries at the register with your smartphone.-->
 - [Fidelity](/previous-gigs/fidelity)<br>
-  Helped build a customization platform for Fidelity’s Bloom app, reaching
-  tens of thousands of students and employer plans.
+  Built the platform behind partner-branded versions of Fidelity Bloom, reaching
+  about 50,000 students in its first year and later supporting 26,000 employer plans.
 <!--- [Front Porch](#frontporch)-->
   <!--R&D/mobile ad prototypes to pay for free hotspot wifi.-->
 <!--- [IDEXX Labs](#idexx)-->
   <!--Veterinarian diagnostic testing and training, now in AU.-->
 - [InCharge Energy](/previous-gigs/incharge-energy)<br>
-  Scaled InCharge Energy's data pipeline to process hundreds of millions of
-  EV-charger messages daily with real-time insights.
+  Built a real-time pipeline processing hundreds of millions of EV-charger
+  messages daily with 99.9%+ uptime.
 <!--- [Localytics](#localytics)-->
   <!--Use Twitter data to make smarter marketing decisions.-->
 <!--- [Mirion](#mirion)-->
@@ -47,8 +47,8 @@ Previous Gigs
 <!--- [octoScope](#octoScope)-->
   <!--Test wifi performance with an iPhone.-->
 - [PayPal](/previous-gigs/paypal)<br>
-  Developed mobile SDKs that let retailers add PayPal-powered in-store payments
-  to their mobile apps.
+  Built iOS and Android SDKs that let major retailers offer PayPal in-store
+  payments through their own apps.
 <!--- [PrismHR](#prism)-->
   <!--Private–labeled enterprise HR mobile apps.-->
 <!--- [See Yourself Health](#seeyourselfhealth)-->
@@ -68,8 +68,8 @@ Previous Gigs
 <!--- [Verizon](#verizon)-->
   <!--Showcase M.O. ad possibilities with proof–of–concepts apps.-->
 - [Zipcar](/previous-gigs/zipcar)<br>
-  Kept aging infrastructure reliable, rebuilt core services, and increased other
-  team members productivity.
+  Kept Zipcar's unsupported TorqueBox service reliable through a three-month
+  migration, then helped build shared APIs for its move toward microservices.
 
 <section class="cta">
 

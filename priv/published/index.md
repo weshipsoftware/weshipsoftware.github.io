@@ -62,14 +62,14 @@ We've each dedicated over two decades to shipping software used daily by
 **thousands of companies** and **millions of customers**.
 
 - [Cumberland Farms](/previous-gigs/cumberland-farms)<br>
-  Grew Cumberland Farms’ SmartPay into a rewards platform handling billions in
-  revenue.
+  Scaled SmartPay Rewards into a platform that has handled more than $5 billion
+  in sales and saved customers millions.
 - [InCharge Energy](/previous-gigs/incharge-energy)<br>
-  Scaled InCharge Energy’s data pipeline to process hundreds of millions of
-  EV-charger messages daily with real-time insights.
+  Built a real-time pipeline processing hundreds of millions of EV-charger
+  messages daily with 99.9%+ uptime.
 - [PayPal](/previous-gigs/paypal)<br>
-  Developed mobile SDKs that let retailers add PayPal-powered in-store payments
-  to their mobile apps.
+  Built iOS and Android SDKs that let major retailers offer PayPal in-store
+  payments through their own apps.
 
 … and [plenty more](/previous-gigs).
 
