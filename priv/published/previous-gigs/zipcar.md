@@ -47,7 +47,7 @@ suited to take ownership. From late 2018 into early 2019, he assessed, tuned,
 and maintained Zipcar's deployment, **extending its reliability for three months
 as the company migrated to a replacement**.
 
-After TorqueBox was decommissioned, Richard joined the core API services team,
+After TorqueBox was stabilized, Richard joined the core API services team,
 helping build **foundational APIs** for other engineering teams developing
 microservices. Over the next nine months, his work helped Zipcar **bridge its
 legacy platform and emerging microservices architecture**.
@@ -67,7 +67,7 @@ within budget.==
 
   Planning a move to **microservices**?
 
-  Want your engineering teams to **deliver with fewer blockers**?
+  Need help **unblocking engineers to keep delivery on track**?
 
   {WSS.include "_cta-calendly.md"}
 

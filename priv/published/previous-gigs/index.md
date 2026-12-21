@@ -73,7 +73,7 @@ Previous Gigs
 
 <section class="cta">
 
-  Does any of this sounds like what you’re looking for?
+  Does any of this sound like what you’re looking for?
 
   **Let us know what you’re up to**.
 
