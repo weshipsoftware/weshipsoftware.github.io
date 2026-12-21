@@ -13,16 +13,16 @@ breadcrumbs:
 
 Zipcar
 ======
-Richard helped **Zipcar** transition from an ==aging monolith to a
+Richard helped **Zipcar** transition from an ==aging monolith toward a
 microservices architecture==.
 
 Zipcar is the world's leading car-sharing service, giving members on-demand
 access to cars by the hour or day.
 
-Richard joined Zipcar in 2018, bringing experience with a **critical, specialized
-technology** the company relied on. Within six months, he was working with the
-core API services team to build foundational APIs used across Zipcar's roughly
-**50-person engineering organization**.
+Richard initially joined Zipcar in 2018 to work with TorqueBox, a **critical,
+specialized technology** the company relied on. Three months later, he was
+working with the core API services team to build foundational APIs used across
+Zipcar's roughly **50-person engineering organization**.
 
 The Challenge
 -------------
@@ -32,43 +32,45 @@ The Challenge
 
 The Solution
 ------------
-From late 2018 to early 2019, Richard was Zipcar's go-to engineer for its
-TorqueBox deployment, a Ruby application server that was no longer actively
-developed or supported. He assessed and tuned the environment, handled ongoing
-maintenance, and kept the service reliable.
+<aside class="right">
+  <strong>Keeping pace:</strong><br />
+  Richard also supported engineers by resolving technical blockers,
+  keeping work moving across teams.
+</aside>
 
-He then joined the core API services team, building foundational APIs that
-other engineering teams relied on to develop their microservices.
+TorqueBox was an open-source Ruby application platform built on JBoss and JRuby.
+When development and support for TorqueBox ended in 2018, **Zipcar was left with
+a service few engineers knew how to maintain**.
 
-Richard's experience across eight programming languages also made him a
-resource for colleagues: he helped engineers troubleshoot issues and clear
-technical blockers so teams could keep delivery moving.
+Richard's experience with TorqueBox while building [SmartPay] made him well
+suited to take ownership. From late 2018 into early 2019, he assessed, tuned,
+and maintained Zipcar's deployment, **extending its reliability for three months
+as the company migrated to a replacement**.
+
+After TorqueBox was decommissioned, Richard joined the core API services team,
+helping build **foundational APIs** for other engineering teams developing
+microservices. Over the next nine months, his work helped Zipcar **bridge its
+legacy platform and emerging microservices architecture**.
 
 The Result
 ----------
-Zipcar kept its aging application server reliable until decommissioning while
-moving toward a microservices architecture. Rebuilt core services gave other
-engineering teams a foundation for delivering their own microservices on time
-and within budget. Together, these improvements reduced technical risk and
-helped teams stay productive through the transition.
+Zipcar ==reduced operational risk== by keeping its aging application server
+**reliable during the migration**, then decommissioning it once the replacement
+was in place. Rebuilt core services gave engineering teams shared APIs to build
+on as they moved toward microservices, **reducing their dependence on the legacy
+system**. This foundation helped teams ==deliver their services on time and
+within budget.==
 
 <section class="cta">
 
-  Want engineers that can **keep your infrastructure reliable**?
+  Need to **keep critical systems reliable** while you modernize?
 
-  Do you need help **building out microservices**?
+  Planning a move to **microservices**?
 
-  Are you looking to **increase productivity**?
+  Want your engineering teams to **deliver with fewer blockers**?
 
   {WSS.include "_cta-calendly.md"}
 
 </section>
 
-<!--<aside class="right">
-  Fleet management, geolocation, membership, payments, and IOT device
-  communication APIs.
-</aside>
-
-<aside class="left">
-  Ruby, Javascript, Java, Groovy, Kotlin, and TCL were all used at Zipcar.
-</aside>-->
+[SmartPay]: /previous-gigs/cumberland-farms
