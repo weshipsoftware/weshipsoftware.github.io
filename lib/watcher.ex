@@ -12,14 +12,13 @@ defmodule WSS.Watcher do
     Logger.info("Watching for changes")
     WSS.run(:all)
 
-    {:ok, {nil, nil, nil, nil}}
+    {:ok, {nil, nil}}
   end
 
-  def handle_info({:file_event, _pid, {path, _event}}, {_, _, previous_inode, previous_time}) do
+  def handle_info({:file_event, _pid, {path, _event}}, {previous_inode, previous_time}) do
     dir = directory(path)
     inode = if File.exists?(path), do: File.stat!(path).inode, else: -1
     time = System.os_time(:second)
-    event = {path, dir, inode, time}
 
     if dir == @target, do: WSS.run(:sitemap)
 
@@ -31,7 +30,7 @@ defmodule WSS.Watcher do
       end
     end
 
-    {:noreply, event}
+    {:noreply, {inode, time}}
   end
 
   defp directory(path) do

@@ -6,6 +6,7 @@ defmodule WSS do
 
   @source Application.compile_env!(:wss, :source)
   @target Application.compile_env!(:wss, :target)
+  @tmp_assets Application.compile_env!(:wss, :tmp_assets)
 
   def run(:all) do
     run(:assets)
@@ -14,16 +15,27 @@ defmodule WSS do
   end
 
   def run(:assets) do
-    Logger.info("Building assets")
+    File.rm_rf!(@tmp_assets)
     Mix.Task.run("esbuild", ["default"])
+    sync_assets()
   end
 
   def run(:markdown), do: tree(@source) |> Markdown.build()
   def run(:sitemap), do: tree(@target) |> Sitemap.build()
 
+  def breadcrumbs(links) do
+    links
+    |> Enum.map(fn crumb ->
+      [{label, url}] = Map.to_list(crumb)
+      if url != nil, do: "<a href=\"#{url}\">#{label}</a>", else: label
+    end)
+    |> Enum.join(" / ")
+    |> then(&render("<p class=\"breadcrumbs\">#{&1}</p>"))
+  end
+
   def cache_path(path) do
     mtime =
-      File.stat!("#{@source}/#{path}").mtime
+      File.stat!("#{@target}/#{path}").mtime
       |> NaiveDateTime.from_erl!()
       |> DateTime.from_naive!("Etc/UTC")
       |> DateTime.to_unix(:second)
@@ -38,6 +50,22 @@ defmodule WSS do
   end
 
   def render(content), do: HTML.raw(content)
+
+  defp sync_assets do
+    @tmp_assets
+    |> tree()
+    |> Enum.each(fn source ->
+      target = Path.join([@target, "@", Path.relative_to(source, @tmp_assets)])
+      {:ok, content} = File.read(source)
+
+      if File.read(target) != {:ok, content} do
+        Logger.info("Building #{target}")
+        File.mkdir_p!(Path.dirname(target))
+        File.write!(target, content)
+        run(:markdown)
+      end
+    end)
+  end
 
   defp tree(dir) do
     dir

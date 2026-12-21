@@ -1,17 +1,20 @@
 ---
 layout: _layout.md
+pageTitle: We Ship Software / Previous Gigs / InCharge Energy
 pageClass: previous-gig
 pageId: ev-charging
+breadcrumbs:
+  - We Ship Software: "/"
+  - Previous Gigs: "/previous-gigs"
+  - InCharge Energy: null
 ---
 
-<p class="breadcrumbs">
-  <a href="/">Home</a> / <a href="/previous-gigs/">Previous Gigs</a> / InCharge Energy
-</p>
+{WSS.breadcrumbs @breadcrumbs}
 
 InCharge Energy
 ===============
-Richard helped **InCharge Energy** ingest, store, and analyze **_millions of
-daily messages in real-time_**.
+Richard helped **InCharge Energy** ingest, store, and analyze ==millions of
+daily messages in real-time==.
 
 InCharge Energy is a full-lifecycle energy infrastructure partner delivering EV
 charging, electrical, and distributed energy solutions — from design and
@@ -51,7 +54,7 @@ misses a message.
 The Result
 ----------
 The pipeline is now secure, reliable, and durable at scale, allowing InCharge
-Energy to **_quickly add any number of EV chargers_** and **immediately provide
+Energy to ==quickly add any number of EV chargers== and **immediately provide
 valuable insights** for their customers.
 
 <section class="cta">

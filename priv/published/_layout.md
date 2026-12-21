@@ -1,5 +1,5 @@
 ---
-pageTitle: "We Ship Software"
+pageTitle: We Ship Software
 pageClass: ""
 pageId: ""
 fonts:

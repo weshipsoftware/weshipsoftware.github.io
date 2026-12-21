@@ -1,13 +1,14 @@
 ---
 layout: _layout.md
-pageTitle: "We Ship Software: Release Notes"
+pageTitle: We Ship Software / Previous Gigs
 pageClass: previous-gig
 pageId: index
+breadcrumbs:
+  - We Ship Software: "/"
+  - Previous Gigs: null
 ---
 
-<p class="breadcrumbs">
-  <a href="/">Home</a> / Previous Gigs
-</p>
+{WSS.breadcrumbs @breadcrumbs}
 
 Previous Gigs
 =============
@@ -48,9 +49,6 @@ Previous Gigs
 - [PayPal](/previous-gigs/paypal)<br>
   Developed mobile SDKs that let retailers add PayPal-powered in-store payments
   to their mobile apps.
-
-- [Zipcar](/previous-gigs/zipcar)<br>
-  Kept aging infrastructure reliable, rebuilt core services, and increased other team members productivity.
 <!--- [PrismHR](#prism)-->
   <!--Private–labeled enterprise HR mobile apps.-->
 <!--- [See Yourself Health](#seeyourselfhealth)-->
@@ -69,7 +67,9 @@ Previous Gigs
   <!--R&D/circular navigation interface for a mobile news app.-->
 <!--- [Verizon](#verizon)-->
   <!--Showcase M.O. ad possibilities with proof–of–concepts apps.-->
-
+- [Zipcar](/previous-gigs/zipcar)<br>
+  Kept aging infrastructure reliable, rebuilt core services, and increased other
+  team members productivity.
 
 <section class="cta">
 

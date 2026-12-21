@@ -1,10 +1,10 @@
 ---
 layout: _layout.md
-pageTitle: "We Ship Software: README"
+pageTitle: We Ship Software / README
 pageId: readme
 ---
 
-**_We Ship Software_** is a small-batch internet studio run by
+<mark>We Ship Software</mark> is a small-batch internet studio run by
 [Jarrod Taylor][jt] & [Richard Rissanen][rr] focused on one thing:
 **shipping software**.
 
@@ -52,7 +52,7 @@ A small studio, by design
 <aside class="right">Lower overhead, higher impact.</aside>
 
 **We keep our client roster small** so we can manage, architect, and build
-your project ourselves, **_hands-on from start to finish_**. Our **focused,
+your project ourselves, ==hands-on from start to finish==. Our **focused,
 direct collaboration** means fewer handoffs, less coordination, less context
 loss, and faster decisions.
 
@@ -77,7 +77,7 @@ Straightforward, weekly pricing
 -------------------------------
 <aside class="right">Pause or stop anytime.</aside>
 
-We bill on a **weekly subscription** ranging from **_$10,000 to $25,000_**,
+We bill on a **weekly subscription** ranging from ==$10,000 to $25,000==,
 depending on pace and involvement. Week-to-week means **no long term
 commitments** and **no vendor lock-ins**. And by paying upfront for that week’s
 deliverables, **you retain ownership of the work we create for you**.

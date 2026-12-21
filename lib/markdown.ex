@@ -16,7 +16,8 @@ defmodule WSS.Markdown do
   end
 
   defp valid?(path) do
-    Path.extname(path) == ".md" and not String.starts_with?(Path.basename(path), "_")
+    Path.extname(path) == ".md" and
+      not String.starts_with?(Path.basename(path), "_")
   end
 
   defp target(source) do
@@ -31,48 +32,62 @@ defmodule WSS.Markdown do
   defp html({source, target}) do
     {source, target, render(source)}
   rescue
-    error in File.Error ->
+    error ->
       Logger.error("#{source}: #{Exception.message(error)}")
       {source, target, nil}
   end
 
   def render(source, context \\ []) do
-    data = File.read!(source)
+    document =
+      source
+      |> File.read!()
+      |> MDEx.parse_document!(extension: [front_matter_delimiter: "---"])
 
-    {yaml, markdown} =
-      if String.starts_with?(data, "---") do
-        [_, yaml, markdown] = String.split(data, "---", parts: 3)
-        yaml = YamlElixir.read_from_string!(yaml)
-        {yaml, markdown}
-      else
-        {%{}, data}
+    front_matter =
+      case document[MDEx.FrontMatter] do
+        [%MDEx.FrontMatter{literal: raw}] ->
+          raw
+          |> String.trim()
+          |> String.trim_leading("---")
+          |> String.trim_trailing("---")
+          |> YamlElixir.read_from_string!()
+
+        _ ->
+          %{}
       end
 
     {template, context} =
-      yaml
+      front_matter
       |> Enum.map(fn {key, value} -> {String.to_atom(key), value} end)
       |> Keyword.merge(context)
       |> Keyword.pop(:layout, false)
 
-    # TODO: Remove this when MDEx supports Phoenix LiveView tags natively.
-    Code.ensure_loaded!(Phoenix.LiveView.TagEngine)
-
     html =
-      markdown
-      |> MDEx.to_heex!(assigns: context, extension: [table: true])
+      %{document | nodes: Enum.reject(document.nodes, &match?(%MDEx.FrontMatter{}, &1))}
+      |> to_string()
+      |> MDEx.to_heex!(
+        assigns: context,
+        extension: [
+          highlight: true,
+          ofm_block_ids: true,
+          strikethrough: true,
+          table: true,
+          tasklist: true
+        ]
+      )
       |> Phoenix.HTML.Safe.to_iodata()
       |> IO.iodata_to_binary()
 
-    if template,
-      do: render("#{@source}/#{template}", Keyword.put(context, :inner_content, html)),
-      else: html
+    if template do
+      context = Keyword.put(context, :inner_content, html)
+      render("#{@source}/#{template}", context)
+    else
+      html
+    end
   end
 
   defp changed?({_, _, nil}), do: false
-
-  defp changed?({_, target, html}) do
-    File.read(target) != {:ok, html}
-  end
+  defp changed?({_, target, html}), do: File.read(target) != {:ok, html}
 
   defp save({source, target, html}) do
     Logger.info("Building #{source} -> #{target}")

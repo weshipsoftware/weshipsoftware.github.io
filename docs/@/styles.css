@@ -358,8 +358,7 @@ html {
 main {
   background: white;
 }
-mark,
-strong em {
+mark {
   background: yellow;
   border-radius: 1px;
   font-style: normal;
@@ -439,6 +438,11 @@ p.breadcrumbs {
   font-size: .875rem !important;
   margin-top: -1.5rem !important;
   margin-bottom: -.5rem !important;
+  a[href="/"] {
+    background-color: yellow;
+    font-weight: 700;
+    text-decoration: none;
+  }
   a {
     color: black;
     text-decoration-color: black;

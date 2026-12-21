@@ -1,20 +1,21 @@
 ---
 layout: _layout.md
+pageTitle: We Ship Software / Previous Gigs / Cumberland Farms
 pageClass: previous-gig
 pageId: smartpay
+breadcrumbs:
+  - We Ship Software: "/"
+  - Previous Gigs: "/previous-gigs"
+  - Cumberland Farms: null
 promo: https://cstoredecisions.com/eg-american-launches-smartpay-promotion/
 ---
 
-<p class="breadcrumbs">
-  <a href="/">Home</a>
-  / <a href="/previous-gigs/">Previous Gigs</a>
-  / Cumberland Farms
-</p>
+{WSS.breadcrumbs @breadcrumbs}
 
 Cumberland Farms
-===============
+================
 Richard helped **Cumberland Farms** scale _SmartPay Rewards_, which has since
-handled more than **_<a href={@promo} target="_blank">$5 billion in sales</a>_**.
+handled more than ==<a href={@promo} target="_blank">$5 billion in sales</a>==.
 
 <aside class="right">
   Save 10¢/gallon by paying directly from a bank account.
@@ -39,7 +40,7 @@ From 2013 to 2017, Richard was a **go-to engineer** for SmartPay, maintaining
 its infrastructure, APIs, third-party integrations, and apps.
 
 He expanded SmartPay with a **rewards program** and **in-store promotions**,
-helping evolve the program from **_SmartPay_** into **_SmartPay Rewards_**.
+helping evolve the program from ==SmartPay== into ==SmartPay Rewards==.
 
 Richard also led development of new mobile apps for business customers, **giving
 fleet owners an experience tailored to their needs**.
@@ -51,7 +52,7 @@ infrastructure that scales on demand. It now serves **hundreds of stores**,
 The Result
 ----------
 Richard helped take SmartPay Rewards from a friends-and-family launch to a
-mature platform **_handling billions in sales for Cumberland Farms_** while
+mature platform ==handling billions in sales for Cumberland Farms== while
 **saving its customers millions of dollars**.
 
 <section class="cta">
