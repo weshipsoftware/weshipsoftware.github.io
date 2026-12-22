@@ -55,10 +55,11 @@ Previous Gigs
   <!--Track health data to connect with peers and doctors.-->
 <!--- [Sefas Labs](#sefas)-->
   <!--Build internal tools with composable UX components.-->
-<!--- [Spintel](#spintel)-->
-  <!--Subscription–based reporting based on radio airplay data.-->
 <!--- [SmartBear](#smartbear)-->
   <!--R&D/prototype mobile browser designed to automate testing.-->
+- [Spintel](/previous-gigs/spintel)<br>
+  Created reusable radio-airplay reports that gave Spintel’s sales team a
+  repeatable offering for enterprise customers.
 <!--- [TG2/DataSolv](#tg2)-->
   <!--Replace paper field checklists and forms with a tablet.-->
 <!--- [TSD Solutions](#tsd)-->
