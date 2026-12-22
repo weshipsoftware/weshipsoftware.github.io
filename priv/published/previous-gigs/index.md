@@ -69,8 +69,8 @@ Previous Gigs
 <!--- [Verizon](#verizon)-->
   <!--Showcase M.O. ad possibilities with proof–of–concepts apps.-->
 - [Zipcar](/previous-gigs/zipcar)<br>
-  Kept Zipcar's unsupported TorqueBox service reliable through a three-month
-  migration, then helped build shared APIs for its move toward microservices.
+  Kept Zipcar's unsupported TorqueBox service reliable and helped build 
+  shared APIs for its move toward microservices.
 
 <section class="cta">
 
