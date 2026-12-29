@@ -73,7 +73,7 @@ No technical knowledge required. No obligation.
 
 ### 2. Technical Assessment
 
-**Two weeks. $10,000. Fixed fee.**
+**Two weeks. $20,000. Fixed fee.**
 
 Before we recommend changes or begin engineering work, we need to understand what we're working with.
 
