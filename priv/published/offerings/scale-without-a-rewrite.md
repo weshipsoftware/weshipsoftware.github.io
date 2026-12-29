@@ -85,7 +85,7 @@ When available, we'll interview your technical lead or a representative from you
 
 During the second week, we analyze our findings and prepare a detailed report.
 
-**You'll receive:**
+**What you get:**
 
 - **Executive summary:** A clear explanation of the software's condition, risks, and opportunities for business leadership.
 - **Technical findings:** Detailed findings covering architecture, code quality, infrastructure, security, performance, integrations, and operations.
@@ -95,11 +95,13 @@ During the second week, we analyze our findings and prepare a detailed report.
 
 We'll also meet with you to present the findings, explain our recommendations, and answer your questions.
 
-The assessment includes a review of application security, dependencies, access controls, and infrastructure configuration. It does not include formal penetration testing.
+The assessment includes a review of application security, dependencies, access controls, and infrastructure configuration. It does not inclu
+de formal penetration testing.
 
 The assessment starts once payment is received and we have the access and materials needed to begin.
 
-**The assessment is yours to keep.** You can use the findings with your own team, hire us to implement them, or take the roadmap to another engineering partner.
+**The assessment is yours to keep.** You can use the findings with your own team, hire us to implement them, or take the roadmap to another 
+engineering partner.
 
 The $10,000 assessment is a separate engagement and is not credited toward implementation.
 
@@ -113,11 +115,11 @@ We'll work with you to turn the findings into an agreed roadmap. Together, we'll
 
 This is hands-on consulting. We work directly with business leadership and your technical team, if you have one. We provide technical guidance, make architectural decisions, and do the engineering work.
 
-**No fixed bids. No change requests.**
+**No fixed scope.**
 
 Business priorities change. New problems surface. Sometimes you learn something that changes the plan.
 
-We don't lock you into a fixed-bid project or make you renegotiate a contract every time the roadmap changes. We adapt the work as your needs change.
+We don't lock you into a fixed-scoped project or make you renegotiate a contract every time the roadmap changes. We adapt the work as your needs change.
 
 Our weekly team rate ranges from $10,000 to $25,000, depending on project complexity, the level of involvement required, and urgency.
 
@@ -149,7 +151,7 @@ Some clients want to take everything in-house. Others want us to stay involved.
 
 We offer an optional retainer after a Hands-on Engineering engagement. Its scope depends on your needs and may include ongoing maintenance, technical guidance, or access to our team for additional support.
 
-Retainers are billed weekly, paid upfront, and priced according to the support required. They cost less than our standard Hands-on Engineering rate.
+Retainers are billed weekly, paid upfront, and priced according to the support required. They often cost less than our standard Hands-on Engineering rate.
 
 You can pause or end the retainer at any time. No cancellation fees. No forced commitment.
 
@@ -163,17 +165,18 @@ Our combined experience includes work on software for [PayPal](/previous-gigs/pa
 
 We've worked with payment platforms, critical infrastructure, complex integrations, and high-volume systems that businesses depend on every day.
 
-We know how to work with existing software, understand its constraints, and mitigate risks. A rewrite is never the default answer.
+We know how to work with existing software, understand its constraints, and how to mitigate risks. A rewrite is never the default answer.
 
 ## Before you commit to a costly rebuild, let's find out what you actually need.
 
 <section class="cta">
 
-Your software may need a few focused improvements. It may need a modernization effort. A rebuild may even be the right choice.
+Need a few focused improvements? <br />
+Maybe a modernization effort? <br />
+Is a rebuild even be the right choice? 
 
-But you should know why before you spend the money.
 
-**[Book a free call](https://calendly.com/email-weshipsoftware/30min)**
+**[Book a call with experienced engineers](https://calendly.com/email-weshipsoftware/30min)**
 
-Talk through the problem with experienced engineers. Find out what your options are and what to do next.
+Find out what your options are and what to do next.
 </section>
