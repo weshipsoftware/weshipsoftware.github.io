@@ -71,7 +71,7 @@ We've each dedicated over two decades to shipping software used daily by
   Built iOS and Android SDKs that let major retailers offer PayPal in-store
   payments through their own apps.
 
-… and [plenty more](/previous-gigs).
+… and [more](/previous-gigs).
 
 Straightforward, weekly pricing
 -------------------------------
