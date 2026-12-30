@@ -15,7 +15,7 @@ breadcrumbs:
 
 <!-- Should invoke emotion or be a pattern interupt / hard opinion -->
 <!-- Currently too soft -->
-## Don't rewrite what you can improve.
+## Don't rewrite what you can revise.
 
 Your software should help your business grow, not make growth more expensive.
 
@@ -93,7 +93,7 @@ We offer an optional retainer after a Hands-on Engineering engagement. Its scope
 
 We bring decades of combined engineering experience building, maintaining, and modernizing business-critical software.
 
-Our combined experience includes work on software for [PayPal](/previous-gigs/paypal), [Cumberland Farms](/previous-gigs/cumberland-farms), [InCharge Energy](/previous-gigs/incharge-energy), [Zipcar](/previous-gigs/zipcar), and [Spintel](/previous-gigs/spintel).
+Our combined experience includes work on software for [PayPal](/previous-gigs/paypal), [Cumberland Farms](/previous-gigs/cumberland-farms), [InCharge Energy](/previous-gigs/incharge-energy), and [Zipcar](/previous-gigs/zipcar)
 
 We've worked with payment platforms, critical infrastructure, complex integrations, and high-volume systems that businesses depend on daily.
 
