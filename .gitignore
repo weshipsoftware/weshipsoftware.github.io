@@ -9,3 +9,4 @@ wss-*.tar
 /priv/drafts/_*
 .tool-versions
 .expert
+.winc
