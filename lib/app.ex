@@ -11,10 +11,12 @@ defmodule App do
     Code.ensure_loaded!(Phoenix.LiveView.TagEngine)
 
     children = [
-      {Bandit, plug: Server},
-      {Watcher, [@src, @dst]}
+      {Watcher, [@src, @dst]},
+      {Bandit, plug: Server}
     ]
 
-    Supervisor.start_link(children, strategy: :one_for_one, name: Supervisor)
+    Supervisor.start_link(children,
+      strategy: :one_for_one,
+      name: App.Supervisor)
   end
 end
