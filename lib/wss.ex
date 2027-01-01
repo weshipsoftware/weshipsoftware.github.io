@@ -1,6 +1,7 @@
 defmodule WSS do
   alias Phoenix.HTML
-  alias WSS.{Markdown, Sitemap}
+  alias Markdown
+  alias Sitemap
 
   require Logger
 

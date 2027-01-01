@@ -15,18 +15,19 @@ defmodule WSS.MixProject do
   def application do
     [
       extra_applications: [:logger],
-      mod: {WSS.Application, []}
+      mod: {App, []}
     ]
   end
 
   defp deps do
     [
-      {:bandit, "~> 1.15"},
+      {:bandit, "~> 1.16"},
       {:esbuild, "~> 0.10"},
       {:file_system, "~> 1.1"},
-      {:mdex, "~> 0.15"},
+      {:mdex, "~> 0.16"},
+      {:mdex_native, "~> 0.5"},
       {:phoenix_live_view, "~> 1.2"},
-      {:yaml_elixir, "~> 2.12"}
+      {:yaml_elixir, "~> 2.14"}
     ]
   end
 end

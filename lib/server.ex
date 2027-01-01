@@ -1,4 +1,4 @@
-defmodule WSS.Server do
+defmodule Server do
   use Plug.Builder
 
   @dst Application.compile_env!(:wss, :dst)

@@ -1,4 +1,4 @@
-defmodule WSS.Markdown do
+defmodule Markdown do
   require Logger
   require MDEx
 

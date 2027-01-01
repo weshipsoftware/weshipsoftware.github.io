@@ -1,4 +1,4 @@
-defmodule WSS.Sitemap do
+defmodule Sitemap do
   require Logger
 
   @domain "https://weshipsoftware.com"

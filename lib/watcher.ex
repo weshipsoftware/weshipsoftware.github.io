@@ -1,4 +1,4 @@
-defmodule WSS.Watcher do
+defmodule Watcher do
   require Logger
   use GenServer
 

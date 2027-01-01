@@ -1,5 +1,7 @@
 import Config
 
+config :mdex, parser: MDExNative
+
 src = Path.expand("../priv/published", __DIR__)
 dst = Path.expand("../docs", __DIR__)
 tmp = Path.expand("../_build/tmp", __DIR__)
