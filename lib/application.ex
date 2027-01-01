@@ -3,8 +3,8 @@ defmodule WSS.Application do
 
   alias WSS.{Server, Watcher}
 
-  @source Application.compile_env!(:wss, :source)
-  @target Application.compile_env!(:wss, :target)
+  @src Application.compile_env!(:wss, :src)
+  @dst Application.compile_env!(:wss, :dst)
 
   def start(_type, _args) do
     # TODO: Remove this when MDEx supports Phoenix LiveView tags natively.
@@ -12,7 +12,7 @@ defmodule WSS.Application do
 
     children = [
       {Bandit, plug: Server},
-      {Watcher, [@source, @target]}
+      {Watcher, [@src, @dst]}
     ]
 
     Supervisor.start_link(children, strategy: :one_for_one, name: Supervisor)

@@ -1,8 +1,8 @@
 import Config
 
-source = "priv/published"
-target = "docs"
-tmp_assets = Path.expand("../_build/tmp-assets", __DIR__)
+src = Path.expand("../priv/published", __DIR__)
+dst = Path.expand("../docs", __DIR__)
+tmp = Path.expand("../_build/tmp", __DIR__)
 
 config :esbuild,
   version: "0.28.2",
@@ -10,11 +10,14 @@ config :esbuild,
     args: ~w(async.js defer.js styles.css
         --bundle
         --target=es2017
-        --outdir=#{tmp_assets}
+        --outdir=#{tmp}
         --external:/@/*
         --log-level=warning),
-    cd: Path.expand("../#{source}/@", __DIR__),
+    cd: Path.join(src, "@"),
     env: %{"NODE_PATH" => Path.expand("../deps", __DIR__)}
   ]
 
-config :wss, source: source, target: target, tmp_assets: tmp_assets
+config :wss,
+  src: src,
+  dst: dst,
+  tmp: tmp

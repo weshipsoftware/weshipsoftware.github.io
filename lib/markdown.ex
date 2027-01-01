@@ -2,8 +2,8 @@ defmodule WSS.Markdown do
   require Logger
   require MDEx
 
-  @source Application.compile_env!(:wss, :source)
-  @target Application.compile_env!(:wss, :target)
+  @src Application.compile_env!(:wss, :src)
+  @dst Application.compile_env!(:wss, :dst)
 
   def build(paths) do
     paths
@@ -23,7 +23,7 @@ defmodule WSS.Markdown do
   defp target(source) do
     target =
       source
-      |> String.replace_prefix(@source, @target)
+      |> String.replace_prefix(@src, @dst)
       |> String.replace_suffix(".md", ".html")
 
     {source, target}
@@ -80,7 +80,7 @@ defmodule WSS.Markdown do
 
     if template do
       context = Keyword.put(context, :inner_content, html)
-      render("#{@source}/#{template}", context)
+      render("#{@src}/#{template}", context)
     else
       html
     end

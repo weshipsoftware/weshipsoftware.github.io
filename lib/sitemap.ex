@@ -2,8 +2,8 @@ defmodule WSS.Sitemap do
   require Logger
 
   @domain "https://weshipsoftware.com"
-  @target Application.compile_env!(:wss, :target)
-  @sitemap "#{@target}/sitemap.xml"
+  @dst Application.compile_env!(:wss, :dst)
+  @sitemap "#{@dst}/sitemap.xml"
 
   def build(paths) do
     sitemap =
@@ -21,7 +21,7 @@ defmodule WSS.Sitemap do
   defp loc(path) do
     loc =
       path
-      |> String.replace_prefix("#{@target}/", "")
+      |> String.replace_prefix("#{@dst}/", "")
       |> String.replace_suffix(".html", "")
       |> String.replace_suffix("index", "")
 

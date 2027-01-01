@@ -2,7 +2,7 @@ defmodule WSS.Watcher do
   require Logger
   use GenServer
 
-  @target Application.compile_env!(:wss, :target)
+  @dst Application.compile_env!(:wss, :dst)
 
   def start_link(args), do: GenServer.start_link(__MODULE__, args)
 
@@ -20,7 +20,7 @@ defmodule WSS.Watcher do
     inode = if File.exists?(path), do: File.stat!(path).inode, else: -1
     time = System.os_time(:second)
 
-    if dir == @target, do: WSS.run(:sitemap)
+    if dir == @dst, do: WSS.run(:sitemap)
 
     if dir == "priv" and (inode != previous_inode or time != previous_time) do
       case Path.extname(path) do

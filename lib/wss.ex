@@ -4,9 +4,9 @@ defmodule WSS do
 
   require Logger
 
-  @source Application.compile_env!(:wss, :source)
-  @target Application.compile_env!(:wss, :target)
-  @tmp_assets Application.compile_env!(:wss, :tmp_assets)
+  @src Application.compile_env!(:wss, :src)
+  @dst Application.compile_env!(:wss, :dst)
+  @tmp Application.compile_env!(:wss, :tmp)
 
   def run(:all) do
     run(:assets)
@@ -15,13 +15,13 @@ defmodule WSS do
   end
 
   def run(:assets) do
-    File.rm_rf!(@tmp_assets)
+    File.rm_rf!(@tmp)
     Mix.Task.run("esbuild", ["default"])
     sync_assets()
   end
 
-  def run(:markdown), do: tree(@source) |> Markdown.build()
-  def run(:sitemap), do: tree(@target) |> Sitemap.build()
+  def run(:markdown), do: tree(@src) |> Markdown.build()
+  def run(:sitemap), do: tree(@dst) |> Sitemap.build()
 
   def breadcrumbs(links) do
     links
@@ -35,7 +35,7 @@ defmodule WSS do
 
   def cache_path(path) do
     mtime =
-      File.stat!("#{@target}/#{path}").mtime
+      File.stat!("#{@dst}/#{path}").mtime
       |> NaiveDateTime.from_erl!()
       |> DateTime.from_naive!("Etc/UTC")
       |> DateTime.to_unix(:second)
@@ -44,7 +44,7 @@ defmodule WSS do
   end
 
   def include(template, assigns \\ []) do
-    "#{@source}/#{template}"
+    "#{@src}/#{template}"
     |> Markdown.render(assigns)
     |> render()
   end
@@ -52,10 +52,10 @@ defmodule WSS do
   def render(content), do: HTML.raw(content)
 
   defp sync_assets do
-    @tmp_assets
+    @tmp
     |> tree()
     |> Enum.each(fn source ->
-      target = Path.join([@target, "@", Path.relative_to(source, @tmp_assets)])
+      target = Path.join([@dst, "@", Path.relative_to(source, @tmp)])
       {:ok, content} = File.read(source)
 
       if File.read(target) != {:ok, content} do
