@@ -26,10 +26,10 @@ fonts:
     <link rel="icon" type="image/x-icon" href="/@/images/favicon.ico">
     <link :for={path <- @fonts} rel="preload" as="font" type="font/woff2"
       href={"/@/fonts/#{path}.woff2"}>
-    <link rel="stylesheet" href={WSS.cache_path("/@/styles.css")}>
+    <link rel="stylesheet" href={HTML.cache_path("/@/styles.css")}>
     <script async src="https://plausible.io/js/pa-8nTgQuke-dyGyCMrKZWDY.js"></script>
-    <script src={WSS.cache_path("/@/async.js")} async></script>
-    <script src={WSS.cache_path("/@/defer.js")} defer></script>
+    <script src={HTML.cache_path("/@/async.js")} async></script>
+    <script src={HTML.cache_path("/@/defer.js")} defer></script>
     <title>{@pageTitle}</title>
   </head>
   <body class={@pageClass} id={@pageId}>
@@ -48,7 +48,7 @@ fonts:
         </div>
       </header>
       <article>
-        {WSS.render @inner_content}
+        {HTML.render @inner_content}
       </article>
       <footer>
         <p id="mark">

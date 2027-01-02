@@ -8,3 +8,4 @@ erl_crash.dump
 wss-*.tar
 /priv/drafts/_*
 .tool-versions
+.expert

@@ -9,7 +9,7 @@ breadcrumbs:
   - Spintel: null
 ---
 
-{WSS.breadcrumbs @breadcrumbs}
+{HTML.breadcrumbs @breadcrumbs}
 
 Spintel
 =======
@@ -70,6 +70,6 @@ helping new team members ==get up to speed faster==.
 
   Want new hires to **contribute sooner**?
 
-  {WSS.include "_cta-calendly.md"}
+  {HTML.include "_cta-calendly.md"}
 
 </section>

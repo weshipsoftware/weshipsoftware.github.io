@@ -9,7 +9,7 @@ breadcrumbs:
   - PayPal: null
 ---
 
-{WSS.breadcrumbs @breadcrumbs}
+{HTML.breadcrumbs @breadcrumbs}
 
 PayPal
 ======
@@ -87,6 +87,6 @@ purchases without cash or a card on hand==.
 
   How about an in-house **payment system of your own**?
 
-  {WSS.include "_cta-calendly.md"}
+  {HTML.include "_cta-calendly.md"}
 
 </section>
