@@ -2,16 +2,7 @@
 pageTitle: We Ship Software
 pageClass: ""
 pageId: ""
-fonts:
-  [
-    "text/400",
-    "text/400i",
-    "text/500",
-    "text/700",
-    "text/700i",
-    "text/900",
-    "handwriting/400",
-  ]
+fonts: ["Caveat", "Freeman", "Outfit"]
 ---
 
 <!DOCTYPE html>

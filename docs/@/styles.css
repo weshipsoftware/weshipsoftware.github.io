@@ -1,154 +1,22 @@
-/* css/fonts.css */
+/* styles.css */
 @font-face {
-  font-family: headline;
-  font-style: normal;
-  font-weight: 300;
-  src: url(/@/fonts/headline/300.woff2);
+  font-family: Caveat;
+  font-weight: 400 700;
+  src: url(/@/fonts/Caveat.woff2);
 }
 @font-face {
-  font-family: headline;
-  font-style: italic;
-  font-weight: 300;
-  src: url(/@/fonts/headline/300i.woff2);
+  font-family: DMMono;
+  src: url(/@/fonts/DMMono.woff2);
 }
 @font-face {
-  font-family: headline;
-  font-style: normal;
-  font-weight: 400;
-  src: url(/@/fonts/headline/400.woff2);
+  font-family: Freeman;
+  src: url(/@/fonts/Freeman.woff2);
 }
 @font-face {
-  font-family: headline;
-  font-style: italic;
-  font-weight: 400;
-  src: url(/@/fonts/headline/400i.woff2);
+  font-family: Outfit;
+  font-weight: 100 900;
+  src: url(/@/fonts/Outfit.woff2);
 }
-@font-face {
-  font-family: headline;
-  font-style: normal;
-  font-weight: 500;
-  src: url(/@/fonts/headline/500.woff2);
-}
-@font-face {
-  font-family: headline;
-  font-style: italic;
-  font-weight: 500;
-  src: url(/@/fonts/headline/500i.woff2);
-}
-@font-face {
-  font-family: headline;
-  font-style: normal;
-  font-weight: 700;
-  src: url(/@/fonts/headline/700.woff2);
-}
-@font-face {
-  font-family: headline;
-  font-style: italic;
-  font-weight: 700;
-  src: url(/@/fonts/headline/700i.woff2);
-}
-@font-face {
-  font-family: headline;
-  font-style: normal;
-  font-weight: 800;
-  src: url(/@/fonts/headline/800.woff2);
-}
-@font-face {
-  font-family: headline;
-  font-style: italic;
-  font-weight: 800;
-  src: url(/@/fonts/headline/800i.woff2);
-}
-@font-face {
-  font-family: headline;
-  font-style: normal;
-  font-weight: 900;
-  src: url(/@/fonts/headline/900.woff2);
-}
-@font-face {
-  font-family: headline;
-  font-style: italic;
-  font-weight: 900;
-  src: url(/@/fonts/headline/900i.woff2);
-}
-@font-face {
-  font-family: text;
-  font-style: normal;
-  font-weight: 100;
-  src: url(/@/fonts/text/100.woff2);
-}
-@font-face {
-  font-family: text;
-  font-style: italic;
-  font-weight: 100;
-  src: url(/@/fonts/text/100i.woff2);
-}
-@font-face {
-  font-family: text;
-  font-style: normal;
-  font-weight: 300;
-  src: url(/@/fonts/text/300.woff2);
-}
-@font-face {
-  font-family: text;
-  font-style: italic;
-  font-weight: 300;
-  src: url(/@/fonts/text/300i.woff2);
-}
-@font-face {
-  font-family: text;
-  font-style: normal;
-  font-weight: 400;
-  src: url(/@/fonts/text/400.woff2);
-}
-@font-face {
-  font-family: text;
-  font-style: italic;
-  font-weight: 400;
-  src: url(/@/fonts/text/400i.woff2);
-}
-@font-face {
-  font-family: text;
-  font-style: normal;
-  font-weight: 500;
-  src: url(/@/fonts/text/500.woff2);
-}
-@font-face {
-  font-family: text;
-  font-style: italic;
-  font-weight: 500;
-  src: url(/@/fonts/text/500i.woff2);
-}
-@font-face {
-  font-family: text;
-  font-style: normal;
-  font-weight: 700;
-  src: url(/@/fonts/text/700.woff2);
-}
-@font-face {
-  font-family: text;
-  font-style: italic;
-  font-weight: 700;
-  src: url(/@/fonts/text/700i.woff2);
-}
-@font-face {
-  font-family: text;
-  font-style: normal;
-  font-weight: 900;
-  src: url(/@/fonts/text/900.woff2);
-}
-@font-face {
-  font-family: text;
-  font-style: italic;
-  font-weight: 900;
-  src: url(/@/fonts/text/900i.woff2);
-}
-@font-face {
-  font-family: handwriting;
-  src: url(/@/fonts/handwriting/400.woff2);
-}
-
-/* css/design.css */
 * {
   line-height: calc(1em + 0.4rem);
 }
@@ -156,10 +24,10 @@
   background: cyan;
 }
 :root {
-  font-family: text, sans-serif;
+  font-family: Outfit, sans-serif;
   font-size: 16px;
   font-size: clamp(1rem, 2vw, 1.5rem);
-  font-weight: 400;
+  font-weight: 350;
 }
 a {
   color: inherit;
@@ -187,9 +55,8 @@ article {
 }
 aside {
   color: mediumblue;
-  font-family: handwriting, sans-serif;
-  font-size: .875rem;
-  line-height: 1.25rem;
+  font-family: Caveat, sans-serif;
+  line-height: 1rem;
   position: absolute;
   width: 6rem;
   @media (max-width: 48rem) {
@@ -232,7 +99,7 @@ footer {
   }
   p#mark {
     color: black;
-    font-family: headline, sans-serif;
+    font-family: Freeman, sans-serif;
     font-weight: 700;
     font-size: 1.5rem;
     span {
@@ -262,6 +129,11 @@ footer {
       }
     }
   }
+}
+h1,
+h2,
+h3 {
+  font-family: Freeman, sans-serif;
 }
 h1 {
   background: black;
@@ -298,11 +170,12 @@ h2 {
   font-weight: 800;
   margin: 3rem 0 0.4rem 0;
   letter-spacing: -0.01em;
+  text-transform: uppercase;
 }
 h3 {
-  font-size: 1.25rem;
+  font-size: 1rem;
   font-weight: 700;
-  font-variant: all-small-caps;
+  text-transform: uppercase;
   margin: 1.5rem 0 0.4rem 0;
 }
 header {
@@ -331,7 +204,7 @@ header {
     & > div {
       display: flex;
       flex-direction: column;
-      font-family: headline, sans-serif;
+      font-family: Freeman, sans-serif;
       font-size: 4.5rem;
       font-weight: 800;
       span {
@@ -362,7 +235,7 @@ mark {
   background: yellow;
   border-radius: 1px;
   font-style: normal;
-  font-weight: 700;
+  font-weight: 600;
   margin: 0 -0.125rem;
   padding: 0 0.125rem;
   a {
@@ -382,6 +255,9 @@ ul {
 }
 p {
   margin: 0 0 0.4rem 0;
+}
+strong {
+  font-weight: 600;
 }
 section.cta {
   background: mintcream;
@@ -460,8 +336,6 @@ p.breadcrumbs {
   margin-left: -.5rem;
   width: calc(100% + 1rem);
 }
-
-/* css/readme.css */
 body#readme {
   header a:last-child {
     display: none;
@@ -474,19 +348,15 @@ body#readme {
   }
   article > p:last-child {
     color: navy;
-    font-family: handwriting, sans-serif;
+    font-family: Caveat, sans-serif;
     font-size: 1.25rem;
     font-weight: bold;
     margin-top: 3rem;
     text-align: right;
   }
 }
-
-/* css/previous-gigs.css */
 body.previous-gig:not(#index) {
   h1:before {
     content: "Previous Gig";
   }
 }
-
-/* styles.css */

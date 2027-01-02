@@ -9,8 +9,9 @@ pageId: readme
 **shipping software**.
 
 <aside class="right">
-  <p>Hiring sites<br/>are broken.</p>
-  <p>Freelancers<br/>are unreliable.</p>
+  Hiring sites are broken.
+  <br><br>
+  Freelancers are unreliable.
 </aside>
 
 Hiring means sifting through a flood of applicants followed by weeks of

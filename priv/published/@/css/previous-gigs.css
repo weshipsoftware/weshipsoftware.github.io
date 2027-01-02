@@ -1,3 +1,0 @@
-body.previous-gig:not(#index) {
-  h1:before {content: "Previous Gig"}
-}
