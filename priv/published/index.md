@@ -88,7 +88,7 @@ deliverables, **you retain ownership of the work we create for you**.
 
   What **decision** do you need to make?
 
-  {WSS.include "_cta-calendly.md"}
+  {HTML.include "_cta-calendly.md"}
 
 </section>
 

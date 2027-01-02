@@ -1,14 +1,16 @@
-defmodule WSS.MixProject do
+defmodule MixProject do
   use Mix.Project
 
   def project do
     [
-      app: :wss,
+      app: :app,
       version: "0.0.0",
       elixir: "~> 1.20",
       build_per_environment: false,
       start_permanent: Mix.env() == :prod,
-      deps: deps()
+      deps: deps(),
+      config_path: "config.exs",
+      elixirc_paths: ["app.ex"]
     ]
   end
 

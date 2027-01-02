@@ -9,7 +9,7 @@ breadcrumbs:
   - InCharge Energy: null
 ---
 
-{WSS.breadcrumbs @breadcrumbs}
+{HTML.breadcrumbs @breadcrumbs}
 
 InCharge Energy
 ===============
@@ -65,6 +65,6 @@ valuable insights** for their customers.
 
   Are you looking to provide **valuable insights** to your customers?
 
-  {WSS.include "_cta-calendly.md"}
+  {HTML.include "_cta-calendly.md"}
 
 </section>

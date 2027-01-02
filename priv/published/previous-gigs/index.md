@@ -8,7 +8,7 @@ breadcrumbs:
   - Previous Gigs: null
 ---
 
-{WSS.breadcrumbs @breadcrumbs}
+{HTML.breadcrumbs @breadcrumbs}
 
 Previous Gigs
 =============
@@ -78,6 +78,6 @@ Previous Gigs
 
   **Let us know what you’re up to**.
 
-  {WSS.include "_cta-calendly.md"}
+  {HTML.include "_cta-calendly.md"}
 
 </section>

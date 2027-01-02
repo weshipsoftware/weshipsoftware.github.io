@@ -10,7 +10,7 @@ breadcrumbs:
 promo: https://cstoredecisions.com/eg-american-launches-smartpay-promotion/
 ---
 
-{WSS.breadcrumbs @breadcrumbs}
+{HTML.breadcrumbs @breadcrumbs}
 
 Cumberland Farms
 ================
@@ -63,6 +63,6 @@ mature platform ==handling billions in sales for Cumberland Farms== while
 
   Are you looking to build **resilient and scalable infrastructure**?
 
-  {WSS.include "_cta-calendly.md"}
+  {HTML.include "_cta-calendly.md"}
 
 </section>
